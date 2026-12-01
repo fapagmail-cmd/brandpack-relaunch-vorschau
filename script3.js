@@ -86,3 +86,15 @@ dialog.addEventListener('click', event => {
   const rect = dialog.getBoundingClientRect();
   if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
 });
+
+// Auf der Startseite folgt die aktive Markierung den vorhandenen Abschnittslinks.
+function updateSectionNavigation() {
+  if (!document.querySelector('#agency')) return;
+  navigation.querySelectorAll('a').forEach(link => {
+    const active = link.hash && link.hash === window.location.hash;
+    if (active) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('hashchange', updateSectionNavigation);
+updateSectionNavigation();

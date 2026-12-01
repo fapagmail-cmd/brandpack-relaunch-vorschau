@@ -116,3 +116,15 @@
  .contact-link{font-size:17px}
 }
 @media(prefers-reduced-motion:reduce){.enhanced .discipline-copy,.language-toggle,.more-link{transition:none}}
+
+/* Aktiver Bereich der Hauptnavigation, ab 01.12.2026. */
+.variant-three .main-nav{gap:.7vw}
+.variant-three .main-nav a{padding:.35em .8em}
+.variant-three .main-nav a[aria-current]{background:var(--cyan);color:#080808}
+.variant-three .main-nav a[aria-current]::after{display:none}
+.project-image-link{display:block}
+.project-image-link img{display:block;width:100%;height:auto}
+.project-caption h3 a:hover,.project-caption h2 a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){.variant-three .main-nav{gap:8px}.variant-three .main-nav a{padding:10px 12px}}
+
+@media(max-width:600px){.variant-three .case>.project-image-link>img{aspect-ratio:1.3;object-fit:cover}}
