@@ -1,0 +1,137 @@
+/* Drei Projektseiten – gemeinsame Bildinformationen aus work.css bleiben bestehen. */
+.project-page{--project-accent:#d284b0}
+.project-page .work-hero{aspect-ratio:1920/1081}
+.project-page .project-intro-copy h1{font-family:Jost,Arial,sans-serif;font-weight:300;font-size:5.1vw;line-height:1;letter-spacing:-.02em;margin:0 0 2vw}
+.project-intro-copy .translatable{font-size:clamp(16px,1.35vw,26px);line-height:1.28;margin-bottom:1.3em;padding-right:32px}
+.project-intro-copy .translatable:last-child{margin-bottom:0}
+.project-heading-mark,.project-story-mark{position:relative;isolation:isolate;white-space:nowrap}
+.project-heading-mark::after,.project-story-mark::after{content:'';position:absolute;z-index:-1;background:var(--project-accent);height:.12em;bottom:.34em;left:0;right:-3vw}
+.project-detail-pair,.project-story{display:grid;grid-template-columns:1fr 1fr;gap:2vw;align-items:start}
+.project-detail-pair{padding-block:3.45vw 2vw}
+.project-story{align-items:center;padding-bottom:7vw}
+.project-story-copy{padding-left:1.3vw}
+.project-page .project-story-title{font-size:5vw;font-weight:300;line-height:1;letter-spacing:-.025em;text-transform:uppercase;margin:0}
+.project-story-mark::after{left:34%;right:-2.7vw}
+.project-page .work-return{margin-bottom:0}
+.priorin-main{background:#efd5e3 url('material/work-priorin/brp_work_priorin_bg.jpg') center top/100% 100% no-repeat}
+.priorin-stage{position:relative;height:125vw}
+.priorin-copy{position:absolute;left:52%;right:9.75%;top:8vw;z-index:2}
+.priorin-copy h1{white-space:nowrap}
+.priorin-page{--project-accent:#ec8491}
+.floating-item{position:absolute;z-index:1}
+.floating-item[open]{z-index:5}
+.floating-item>summary{position:relative;isolation:isolate;width:100%}
+.floating-item>summary>img{width:100%;height:auto;filter:drop-shadow(.8vw 1.1vw 1vw #6d344220)}
+.priorin-bottle-one{left:10%;top:14vw;width:45%}
+.priorin-bottle-two{right:10%;top:52vw;width:42%}
+.priorin-gummy-one{left:39%;top:-2.2vw;width:9%;z-index:3}
+.priorin-gummy-two{left:64%;top:34vw;width:10%;z-index:3}
+.priorin-gummy-three{left:33%;top:107vw;width:10%;z-index:3}
+.priorin-gummy-three>summary::before{content:'';position:absolute;inset:auto -12% -3% 12%;height:17%;border-radius:50%;background:#824c3933;filter:blur(.4vw);z-index:-1;transform:skewX(-25deg)}
+.floating-item .image-info{z-index:8;right:15px;bottom:15px}
+.priorin-stage .floating-item[class*="gummy"] .image-info{top:calc(100% + 12px);bottom:auto;right:0;width:clamp(300px,28vw,440px);max-width:none}
+.floating-item .image-info-hint{right:10px;bottom:10px}
+.priorin-main .project-story-mark::after{background:#b97b9e}
+.rothaus-page{--project-accent:#c9b979;background:#000}
+.rothaus-page .work-hero{aspect-ratio:1920/1051}
+.rothaus-main{color:#fff;background:#29180d}
+.rothaus-lead{position:relative}
+.rothaus-copy{position:absolute;left:10.7%;top:11.5vw;width:28.5%;z-index:2}
+.project-page .rothaus-copy h1{white-space:nowrap;font-size:4.7vw}
+.rothaus-copy .project-heading-mark::after{left:-7.25vw;right:-.2em}
+.rothaus-lower{background:#663a17 url('material/work-rothaus/brp_work_rothaus_bg.jpg') center/100% 100% no-repeat}
+.rothaus-lower .project-story-mark::after{background:#d47a15}
+.rothaus-main .work-return a{color:#fff}
+.salthouse-page{--project-accent:#7dafbd}
+.salthouse-page .brand img{filter:none}
+.salthouse-page .header .main-nav,.salthouse-page .menu-toggle{color:#080808}
+.salthouse-main{background:#d5e2ee}
+.salt-intro{display:grid;grid-template-columns:1fr 1fr;gap:3.45vw;align-items:center;padding-block:2.8vw 5vw}
+.salt-copy{padding-left:.5vw}
+.project-page .salt-copy h1{font-size:5.2vw;line-height:.98;text-transform:uppercase}
+.salt-copy .translatable{max-width:41vw}
+.salt-sea{background:#7db2c0 url('material/work-salthouse/brp_work_salthouse_sortiment_bg.jpg') center top/100% auto no-repeat}
+.salt-range>summary{height:81vw;overflow:hidden}
+.salt-range>summary>img{width:100%;height:auto}
+.salt-sea .project-story{position:relative;margin-top:-3.5vw;padding-bottom:7vw}
+.salthouse-page .project-story-title{font-weight:200}
+.salt-sea .project-story-mark::after{background:#c9e76f}
+.project-page .project-detail-pair .work-image>summary>img{aspect-ratio:875/894;object-fit:cover}
+@media(max-width:1000px){
+ .floating-item .image-info{position:absolute;left:auto;right:10px;bottom:10px;width:300px;max-width:none;box-shadow:0 8px 30px #0001;background:rgba(255,255,255,.97)}
+ .project-intro-copy .translatable{font-size:16px;line-height:1.4}
+ .rothaus-copy{width:35%;left:7%;top:7vw}
+ .rothaus-copy .translatable{font-size:16px;line-height:1.3}
+ .salt-intro{align-items:start}
+ .salt-copy .translatable{max-width:none}
+ .project-page .project-story-title{font-size:4.9vw}
+}
+@media(max-width:600px){
+ .salthouse-page .work-hero>img,.priorin-page .work-hero>img{object-position:65% center}
+ .project-page .work-hero{aspect-ratio:auto;height:66svh;min-height:450px;max-height:680px}
+ .project-page .project-intro-copy h1{font-size:11.3vw;line-height:1.05;margin-bottom:25px}
+ .project-intro-copy .translatable{font-size:17px;line-height:1.5;margin-bottom:20px}
+ .project-heading-mark::after{right:0;height:.11em}
+ .project-story,.project-detail-pair{grid-template-columns:1fr;gap:28px}
+ .project-detail-pair{padding-block:24px}
+ .project-story{padding-bottom:45px}
+ .project-story-copy{padding-left:0}
+ .project-page .project-story-title{font-size:8.7vw;line-height:1.1;font-weight:300}
+ .project-story-mark::after{left:20%;right:0;height:.11em}
+ .priorin-stage{height:auto;display:flex;flex-direction:column;padding-top:68px;padding-bottom:30px}
+ .priorin-copy{position:relative;inset:auto;order:-1;margin-inline:20px;z-index:2}
+ .priorin-copy h1{white-space:normal}
+ .floating-item{position:relative;inset:auto;width:auto;margin-inline:20px}
+ .floating-item>summary{position:relative;inset:auto;width:auto}
+ .floating-item>summary>img{width:100%;filter:drop-shadow(4px 8px 9px #6d344220)}
+ .priorin-bottle-one{width:77%;margin:12px auto 0}
+ .priorin-bottle-two{width:75%;margin:-5px 20px 0 auto}
+ .priorin-gummy-one{width:20%;align-self:flex-end;margin:-14px 28px 0 0}
+ .priorin-gummy-two{width:21%;margin:0 0 0 28px}
+ .priorin-gummy-three{width:22%;margin:12px auto 5px}
+ .floating-item .image-info,.priorin-stage .floating-item[class*="gummy"] .image-info{position:relative;inset:auto;width:calc(100vw - 40px);max-width:none;margin-left:calc(20px - var(--item-left,20px));padding:22px 20px;background:#fff9fc;box-shadow:none}
+ .priorin-bottle-one .image-info{margin-left:calc(20px - 11.5vw)}
+ .priorin-bottle-two .image-info{margin-left:calc(40px - 25vw)}
+ .priorin-stage .priorin-gummy-one.floating-item .image-info{margin-left:calc(48px - 80vw)}
+ .priorin-stage .priorin-gummy-two.floating-item .image-info{margin-left:-8px}
+ .priorin-stage .priorin-gummy-three.floating-item .image-info{margin-left:calc(20px - 39vw)}
+ .priorin-main .project-story{padding-top:20px}
+ .rothaus-copy{position:relative;inset:auto;width:auto;margin-inline:20px;padding-top:76px;padding-bottom:35px;order:-1}
+ .project-page .rothaus-copy h1{font-size:10.8vw;white-space:normal}
+ .rothaus-copy .translatable{font-size:17px;line-height:1.5}
+ .rothaus-copy .project-heading-mark::after{left:0;right:0}
+ .rothaus-lead{display:flex;flex-direction:column;background:#130b06}
+ .rothaus-main-picture>summary{overflow:hidden;aspect-ratio:1/1.1}
+ .rothaus-main-picture>summary>img{height:100%;width:100%;object-fit:cover;object-position:70% center}
+ .rothaus-lower{padding-top:0}
+ .salthouse-page .header .main-nav.is-open{color:#fff}
+ .salt-intro{grid-template-columns:1fr;gap:32px;padding-top:76px;padding-bottom:35px}
+ .salt-copy{padding-left:0}
+ .project-page .salt-copy h1{font-size:10.8vw}
+ .salt-copy .translatable{max-width:none}
+ .salt-range>summary{height:90vw}
+ .salt-range>summary>img{width:100%;height:auto}
+ .salt-sea .project-story{margin-top:0;padding-top:18px;padding-bottom:45px}
+ .salthouse-page .project-story-title{font-weight:200}
+}
+
+@media(min-width:601px) and (max-width:1000px){
+ .priorin-stage{height:auto;display:flex;flex-direction:column;padding-top:68px;padding-bottom:30px}
+ .priorin-copy{position:relative;inset:auto;order:-1;margin-inline:20px;z-index:2}
+ .priorin-copy h1{white-space:normal}
+ .floating-item{position:relative;inset:auto;width:auto;margin-inline:20px}
+ .floating-item>summary{position:relative;inset:auto;width:auto}
+ .floating-item>summary>img{width:100%;filter:drop-shadow(4px 8px 9px #6d344220)}
+ .priorin-bottle-one{width:77%;margin:12px auto 0}
+ .priorin-bottle-two{width:75%;margin:-5px 20px 0 auto}
+ .priorin-gummy-one{width:20%;align-self:flex-end;margin:-14px 28px 0 0}
+ .priorin-gummy-two{width:21%;margin:0 0 0 28px}
+ .priorin-gummy-three{width:22%;margin:12px auto 5px}
+ .floating-item .image-info,.priorin-stage .floating-item[class*="gummy"] .image-info{position:relative;inset:auto;width:calc(100vw - 40px);max-width:none;margin-left:calc(20px - var(--item-left,20px));padding:22px 20px;background:#fff9fc;box-shadow:none}
+ .priorin-bottle-one .image-info{margin-left:calc(20px - 11.5vw)}
+ .priorin-bottle-two .image-info{margin-left:calc(40px - 25vw)}
+ .priorin-stage .priorin-gummy-one.floating-item .image-info{margin-left:calc(48px - 80vw)}
+ .priorin-stage .priorin-gummy-two.floating-item .image-info{margin-left:-8px}
+ .priorin-stage .priorin-gummy-three.floating-item .image-info{margin-left:calc(20px - 39vw)}
+ .priorin-main .project-story{padding-top:20px}
+}
