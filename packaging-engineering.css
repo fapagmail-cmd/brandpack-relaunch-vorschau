@@ -1,0 +1,23 @@
+/* Packaging Engineering follows the supplied desktop composition. */
+.engineering-hero{color:#fff}
+.line-orange{--line-color:#efa000}
+.engineering-statement{padding-block:5vw 6vw}
+.engineering-page .engineering-statement h2{font-size:5.2vw;font-weight:200;line-height:1;letter-spacing:-.025em;margin-bottom:1.6vw}
+.engineering-statement .translatable{max-width:65vw}
+.engineering-pair{display:grid;grid-template-columns:1fr 1fr;gap:3.45vw;margin-bottom:3.45vw}
+.engineering-finish{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.45vw;margin-right:3.45vw;margin-bottom:5vw}
+.engineering-finish-copy{position:relative;isolation:isolate;display:flex;align-items:flex-end;padding:0 1vw 0 10.7vw}
+.engineering-fold-background{position:absolute;inset:0 auto 0 0;width:100%;height:100%;object-fit:contain;object-position:left top;z-index:-1}
+.engineering-page .engineering-finish h2{font-size:4.7vw;font-weight:200;line-height:1.03;letter-spacing:-.025em;margin:0}
+.engineering-finish>.full-image{align-self:start}
+@media(max-width:1000px){.engineering-statement .translatable{max-width:none}}
+@media(max-width:600px){
+ .engineering-statement{padding-block:35px 45px}
+ .engineering-page .engineering-statement h2{font-size:10vw;line-height:1.06;margin-bottom:25px}
+ .engineering-pair{grid-template-columns:1fr;gap:24px;margin-bottom:24px}
+ .engineering-finish{grid-template-columns:1fr;gap:26px;margin-right:0;margin-bottom:30px}
+ .engineering-finish-copy{min-height:400px;padding:35px 20px 10px}
+ .engineering-fold-background{width:85%;object-fit:contain;object-position:left top}
+ .engineering-page .engineering-finish h2{font-size:10.4vw;line-height:1.1}
+ .engineering-finish>.full-image{width:calc(100% - 40px);margin-inline:20px}
+}
