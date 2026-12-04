@@ -1,0 +1,144 @@
+/* Update 04.12.2026: current presentation only, historical variants stay intact. */
+.variant-three .header{position:fixed;inset:0 0 auto;z-index:100;margin:0;padding:2.5vw 3.45vw;min-height:84px;transition:padding .35s,background .35s,box-shadow .35s}
+.variant-three .brand{--word-width:max(145px,12vw);position:relative;display:block;width:calc(var(--word-width) + 3.5vw);height:3.1vw;min-height:32px;min-width:0;flex-shrink:0}
+.variant-three .brand .brand-word{position:absolute;left:0;top:50%;width:var(--word-width);height:auto;transform:translateY(-50%);transition:opacity .35s,transform .45s}
+.variant-three .brand .brand-symbol{position:absolute;left:calc(var(--word-width) + 1vw);top:50%;width:auto;height:100%;transform:translateY(-50%);transition:transform .45s;filter:none}
+.variant-three:not(.cases-page):not(.branding-page):not(.salthouse-page) .header:not(.is-compact) .brand img{filter:brightness(0) invert(1)}
+.variant-three .header .main-nav{transition:font-size .35s; font-size:clamp(14px,1.15vw,22px)}
+.variant-three .header.is-compact{padding:12px 3.45vw;min-height:64px;background:#fffffff5;backdrop-filter:blur(12px);box-shadow:0 1px 0 #0001}
+.variant-three .header.is-compact .brand-word{opacity:0;transform:translate(-20px,-50%);pointer-events:none}
+.variant-three .header.is-compact .brand-symbol{transform:translate(calc(-1 * (var(--word-width) + 1vw)),-50%) scale(.8)}
+.variant-three .header.is-compact .brand img{filter:none}
+.variant-three .header.is-compact .main-nav,.variant-three .header.is-compact .menu-toggle{color:#080808}
+.variant-three .header.is-compact .main-nav{font-size:clamp(13px,1vw,18px)}
+.variant-three.cases-page .cases-overview{padding-top:110px}
+.variant-three .skip-link:focus{z-index:150}
+html{scroll-padding-top:90px}
+.variant-three .legal button{font-size:clamp(13px,1.05vw,18px)}
+.variant-three .ribbon{font-size:clamp(16px,1.4vw,27px);font-weight:300;min-width:0;padding:.22em .75em;line-height:1.15}
+.variant-three .more-link{font-size:clamp(16px,1.3vw,25px);min-width:12vw;min-height:38px;letter-spacing:.45em;padding:.22em 1.3em}
+/* Balanced space around both the title and its optional subtitle. */
+.variant-three .discipline{padding:1.3vw 0}
+.variant-three .discipline-trigger{padding:0;line-height:1.1}
+.variant-three .discipline-copy{display:grid!important;grid-template-rows:0fr;margin:0;min-height:0;visibility:hidden;opacity:0;transition:grid-template-rows .3s ease,opacity .3s ease,margin .3s ease,visibility 0s .3s}
+.variant-three .discipline-copy>.translatable{min-height:0;overflow:hidden}
+.variant-three .discipline.is-open .discipline-copy{grid-template-rows:1fr;margin-top:.35vw;visibility:visible;opacity:1;transition-delay:0s}
+.variant-three .discipline-copy .language-toggle{top:0;right:0}
+.variant-three .emblem{padding:0;border:0;background:none;cursor:pointer}
+.variant-three .emblem img,.variant-three .discipline-emblem img,.variant-three .work-emblem img{animation:emblem-sway 7s ease-in-out infinite;transform-origin:center}
+.variant-three .emblem:hover,.variant-three .discipline-emblem:hover img{transform:none}
+@keyframes emblem-sway{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(12deg)}}
+.brand-intro{padding-top:6vw;padding-bottom:1vw;animation:reveal-intro .35s ease}
+.brand-intro .eyebrow{font-size:clamp(12px,1vw,18px);margin-bottom:1.5vw}
+.brand-intro h2{font-size:clamp(32px,4.5vw,86px);font-weight:200;line-height:1.06;margin-bottom:2vw}
+.brand-intro .translatable{max-width:65vw;font-size:clamp(17px,1.6vw,28px)}
+@keyframes reveal-intro{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+/* Lines are attached to text baselines and scale with the typography. */
+.line-left,.line-right{position:relative;isolation:isolate;white-space:nowrap;--line-color:#00eee5}
+.line-left::after,.line-right::after{content:'';position:absolute;z-index:-1;bottom:.34em;height:.11em;background:var(--line-color)}
+.line-left::after{left:-7.25vw;right:48%}
+.line-right::after{left:32%;right:-7vw}
+.line-yellow{--line-color:#fff45c}.line-gold{--line-color:#c9b979}.line-magenta{--line-color:#f36af3}.line-gradient{--line-color:linear-gradient(90deg,#adefce,#9c8be5)}
+.strategy-page .image-statement h2,.strategy-page .wide-statement h2,.strategy-page .strategy-scribble h2,.branding-page .image-statement h2,.branding-page .branding-scribble h2{font-weight:200}
+.branding-page .branding-statement{align-items:center;padding-top:3.45vw;padding-bottom:4vw}
+.branding-page .branding-statement h2{padding-left:7.25vw}
+.branding-story{display:grid;grid-template-columns:1fr 1fr;padding-block:4vw 5vw}
+.branding-story>div{grid-column:2}
+.branding-story h2{font-size:4.7vw;font-weight:200;line-height:1;margin-bottom:1.8vw}
+.branding-page .branding-scribble{min-height:32vw}
+.branding-page .branding-scribble .scribble-content{padding-top:3vw;padding-bottom:5vw}
+.branding-page .branding-scribble h2{font-size:5.2vw}
+.branding-page .branding-scribble .wide-statement>.translatable{margin:2vw 0 0;max-width:38vw;min-height:0}
+.branding-page .branding-scribble .scribble-content{margin-left:51.5vw;margin-right:9.75vw}
+/* Work updates. */
+.perlweiss-page .work-intro h1{font-weight:600;font-size:4.8vw}
+.work-comparison{display:grid;grid-template-columns:1fr 1fr;gap:4.5vw;align-items:end;padding-bottom:3.45vw}
+.work-comparison h2{font-weight:200;font-size:4.7vw;line-height:1;margin-bottom:1.7vw}
+.work-comparison .translatable{max-width:35vw}
+.priorin-page .priorin-copy h1{font-weight:200}
+.priorin-story{align-items:start}
+.priorin-story-pictures{display:grid;gap:1.3vw}
+.priorin-story .project-story-copy{padding-top:18vw}
+.priorin-story .project-story-copy>.translatable{margin-top:3vw}
+.rothaus-page .work-hero{aspect-ratio:1918/1057}
+.rothaus-intro{padding-top:7vw;padding-bottom:5vw;background:#000}
+.rothaus-intro h1{font-weight:600;font-size:5vw;line-height:.98;margin-bottom:2vw}
+.project-page .rothaus-copy{top:auto;bottom:5vw}
+.project-page .rothaus-copy h2{font-size:4.7vw;font-weight:300;white-space:nowrap;line-height:1;margin-bottom:2vw}
+.rothaus-collection{padding-block:5vw}
+.rothaus-collection h2{font-size:4.7vw;font-weight:300;line-height:1;margin-bottom:2vw}
+.rothaus-collection .translatable+.translatable{margin-top:1.4em}
+/* New discipline: Final Artwork. */
+.artwork-hero{color:white}
+.artwork-packaging{display:grid;grid-template-columns:1fr 1fr;gap:4.5vw;padding-block:4vw 6vw}
+.artwork-page .artwork-packaging h2{font-size:5.2vw;font-weight:200;line-height:1}
+.artwork-pair{display:grid;grid-template-columns:1fr 1fr;gap:3vw;padding-top:3.45vw}
+.artwork-finish{position:relative;isolation:isolate;min-height:46.5vw;padding:3vw 10.7vw 6vw 51.5vw}
+.artwork-finish-background{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover}
+.artwork-page .artwork-finish h2{font-size:5.5vw;font-weight:200;line-height:1}
+@media(max-width:1000px){
+ .variant-three .header{padding:20px 3.45vw}
+ .priorin-story .project-story-copy{padding-top:9vw}
+ .work-comparison{align-items:center}
+ .work-comparison .translatable{max-width:none}
+ .rothaus-copy{width:37%}
+ .project-page .rothaus-copy h2{font-size:4.5vw}
+}
+@media(max-width:600px){
+ .variant-three .header{padding:16px 20px;min-height:76px}
+ .variant-three .brand{--word-width:145px;width:185px;height:32px}
+ .variant-three .brand .brand-symbol{left:calc(var(--word-width) + 14px)}
+ .variant-three .header.is-compact{padding:8px 20px;min-height:60px}
+ .variant-three .header.is-compact .brand-symbol{transform:translate(calc(-1 * (var(--word-width) + 14px)),-50%) scale(.8)}
+ .variant-three .header .main-nav,.variant-three .header.is-compact .main-nav{font-size:21px}
+ .variant-three .header.is-compact .main-nav.is-open{color:#fff}
+ .variant-three .main-nav{top:calc(100% - 1px);left:20px;right:20px}
+ .variant-three .header.is-compact .menu-toggle{font-size:12px}
+ .variant-three.cases-page .cases-overview{padding-top:90px}
+ .variant-three .discipline{padding:18px 0}
+ .variant-three .discipline.is-open .discipline-copy{margin-top:8px}
+ .variant-three .discipline-copy .translatable{padding-bottom:4px}
+ .brand-intro{padding-top:82px;padding-bottom:0}
+ .brand-intro .translatable{max-width:none;line-height:1.5}
+ .brand-intro h2{margin-bottom:25px}
+ .variant-three .ribbon{font-size:16px}
+ .variant-three .more-link{min-width:130px;font-size:16px}
+ .line-left::after{left:0;right:45%}.line-right::after{left:30%;right:0}
+ .branding-page .branding-statement{padding-block:35px}
+ .branding-page .branding-statement h2{padding-left:0}
+ .branding-story{grid-template-columns:1fr;padding-block:35px}
+ .branding-story>div{grid-column:auto}
+ .branding-story h2{font-size:10vw;margin-bottom:24px}
+ .branding-page .branding-scribble .scribble-content{margin-inline:20px;padding-block:35px}
+ .branding-page .branding-scribble h2{font-size:10.8vw}
+ .branding-page .branding-scribble .wide-statement>.translatable{margin-top:24px;max-width:none}
+ .work-comparison{grid-template-columns:1fr;gap:30px;padding-bottom:35px}
+ .work-comparison h2{font-size:10vw;margin-bottom:24px}
+ .perlweiss-page .work-intro h1{font-size:10.4vw}
+ .priorin-story-pictures{gap:20px}
+ .priorin-story .project-story-copy{padding-top:0}
+ .priorin-story .project-story-copy>.translatable{margin-top:25px}
+ .rothaus-intro{padding-top:78px;padding-bottom:35px}
+ .rothaus-intro h1{font-size:10.5vw;margin-bottom:25px}
+ .project-page .rothaus-copy{position:relative;inset:auto;width:auto}
+ .project-page .rothaus-copy h2{font-size:10.8vw;white-space:normal;margin-bottom:25px}
+ .rothaus-collection{padding-block:35px}
+ .rothaus-collection h2{font-size:10.8vw;margin-bottom:25px}
+ .artwork-packaging{grid-template-columns:1fr;gap:25px;padding-block:35px}
+ .artwork-page .artwork-packaging h2{font-size:11vw}
+ .artwork-pair{grid-template-columns:1fr;gap:24px;padding-top:24px}
+ .artwork-finish{min-height:490px;padding:35px 20px 100px}
+ .artwork-finish-background{object-position:70% center}
+ .artwork-page .artwork-finish h2{font-size:11.5vw}
+}
+@media(prefers-reduced-motion:reduce){
+ .variant-three .header,.variant-three .header *,.variant-three .discipline-copy{transition:none!important}
+ .variant-three .emblem img,.variant-three .discipline-emblem img,.variant-three .work-emblem img,.brand-intro{animation:none}
+}
+
+.rothaus-main{background:#000}
+.rothaus-lower{background-color:#1b140f;background-size:100% auto;background-position:center top}
+.brand-intro{margin-inline:10.7vw 9.75vw}
+@media(max-width:600px){.brand-intro{margin-inline:20px}}
+@media(min-width:1001px) and (max-width:1200px){.priorin-gummy-two{top:40vw}}
+@media(max-width:600px){.rothaus-page .work-hero{aspect-ratio:auto;width:100%}}

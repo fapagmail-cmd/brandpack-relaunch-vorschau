@@ -98,3 +98,28 @@ function updateSectionNavigation() {
 }
 window.addEventListener('hashchange', updateSectionNavigation);
 updateSectionNavigation();
+
+// The fixed wordmark yields to the smaller emblem while scrolling.
+const pageHeader = document.querySelector('.header');
+if (pageHeader) {
+  const updateHeader = () => pageHeader.classList.toggle('is-compact', window.scrollY > 64);
+  window.addEventListener('scroll', updateHeader, { passive: true });
+  updateHeader();
+}
+// Introductory copy from variant 2, opened only by activating the round emblem.
+const introButton = document.querySelector('button.emblem');
+const brandIntro = document.querySelector('#brand-intro');
+if (introButton && brandIntro) {
+  introButton.addEventListener('click', () => {
+    const open = introButton.getAttribute('aria-expanded') !== 'true';
+    introButton.setAttribute('aria-expanded', String(open));
+    brandIntro.hidden = !open;
+  });
+  brandIntro.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      brandIntro.hidden = true;
+      introButton.setAttribute('aria-expanded', 'false');
+      introButton.focus();
+    }
+  });
+}
