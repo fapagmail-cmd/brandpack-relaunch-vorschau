@@ -1,0 +1,4 @@
+/* The original six-second animation is used only in the homepage hero. */
+.variant-three .emblem .home-emblem-motion{display:block;position:relative;width:100%;aspect-ratio:1;overflow:hidden;mix-blend-mode:multiply}
+.variant-three .emblem .home-emblem-motion>img{position:absolute;width:160%;max-width:none;height:auto;left:-34%;top:-30%;animation:none;transform:none;filter:url(#home-emblem-tone) contrast(1.2)}
+@media(prefers-reduced-motion:reduce){.variant-three .emblem .home-emblem-motion>img{width:100%;left:0;top:0;filter:none}}
