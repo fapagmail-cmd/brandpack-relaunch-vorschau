@@ -1,6 +1,6 @@
 /* Refinements from 5-1: the next discipline belongs to the final visual. */
-.discipline-next-overlay{position:absolute;left:3.45vw;right:3.45vw;bottom:1.6vw;z-index:2;margin:0;padding:0;justify-content:flex-start}
-.discipline-next-overlay a{max-width:100%;line-height:1.35;padding-block:12px;overflow-wrap:break-word}
+.discipline-next-overlay{position:absolute;left:3.45vw;right:3.45vw;bottom:1.6vw;z-index:2;margin:0;padding:0;justify-content:flex-end}
+.discipline-next-overlay a{max-width:100%;line-height:1.35;padding-block:12px;overflow-wrap:break-word;text-align:right}
 .strategy-page .strategy-scribble{aspect-ratio:1913/931;min-height:0}
 .strategy-page .strategy-scribble .scribble-background{object-position:center;object-fit:cover}
 .strategy-page .strategy-scribble .scribble-content{margin-left:51%;margin-right:9.75%;padding-top:2.7vw;padding-bottom:7vw}
@@ -12,8 +12,6 @@
 .engineering-page .engineering-finish{margin-bottom:0}
 .engineering-last-picture{position:relative;align-self:start;min-width:0}
 .engineering-last-picture>.full-image{width:100%;margin:0}
-.engineering-last-picture .discipline-next-overlay{left:2vw;right:2vw;bottom:1.2vw}
-.engineering-last-picture .discipline-next-overlay a{color:white;text-shadow:0 1px 5px #000,0 1px 2px #000}
 @media(max-width:1000px){
  .strategy-page .strategy-scribble .scribble-content{padding-bottom:85px}
  .branding-page .branding-scribble .scribble-content{padding-bottom:85px}
@@ -28,5 +26,8 @@
  .branding-page .branding-scribble .scribble-content{padding-bottom:100px}
  .artwork-page .artwork-finish{padding-bottom:100px}
  .engineering-last-picture{width:calc(100% - 40px);margin-inline:20px}
- .engineering-last-picture .discipline-next-overlay{left:16px;right:16px;bottom:10px}
 }
+
+.engineering-next-bar{margin:0;padding:22px 3.45vw;min-height:84px;background:#fff;justify-content:flex-end}
+.engineering-next-bar a{padding-block:12px;line-height:1.35;text-align:right}
+@media(max-width:600px){.engineering-next-bar{padding:18px 20px;min-height:80px;font-size:15px}}
