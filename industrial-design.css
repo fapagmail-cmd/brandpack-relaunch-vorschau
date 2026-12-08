@@ -1,0 +1,148 @@
+.industrial-hero {
+  color: #fff;
+}
+
+.industrial-hero .discipline-hero-image {
+  object-position: 54% center;
+}
+
+.industrial-page .discipline-intro h2 {
+  margin-bottom: 1.8vw;
+}
+
+.industrial-chocolate {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 2.2vw;
+  margin-bottom: 5.5vw;
+}
+
+.industrial-cacao {
+  position: relative;
+}
+
+.industrial-cacao-photo {
+  display: block;
+  width: 88%;
+  height: auto;
+  aspect-ratio: 1.4;
+  object-fit: cover;
+}
+
+.industrial-cacao-emblem {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: -5vw;
+  width: 24%;
+  height: auto;
+}
+
+.industrial-page .industrial-chocolate h2,
+.industrial-page .industrial-perlweiss h2 {
+  font-size: 5.45vw;
+  font-weight: 200;
+  line-height: .96;
+}
+
+.industrial-page .industrial-chocolate h2 {
+  position: relative;
+  width: fit-content;
+  margin: -.9vw 0 .8vw;
+}
+
+.industrial-page .industrial-chocolate .translatable {
+  max-width: 43vw;
+}
+
+.industrial-perlweiss {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 1.45vw;
+  margin-right: 3.45vw;
+}
+
+.industrial-perlweiss-copy {
+  position: relative;
+  padding-top: 12vw;
+}
+
+.industrial-perlweiss-copy img {
+  height: 61vw;
+  object-fit: cover;
+  object-position: left bottom;
+}
+
+.industrial-page .industrial-perlweiss h2 {
+  position: absolute;
+  top: 4.7vw;
+  left: 10.7vw;
+  text-transform: uppercase;
+}
+
+.industrial-perlweiss-bottle {
+  margin-bottom: 3.45vw;
+}
+
+.industrial-page .industrial-next {
+  justify-content: flex-end;
+  min-height: 80px;
+}
+
+@media (max-width: 600px) {
+  .industrial-page .discipline-intro h2 {
+    margin-bottom: 26px;
+  }
+
+  .industrial-chocolate,
+  .industrial-perlweiss {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    margin-inline: 20px;
+  }
+
+  .industrial-chocolate {
+    margin-bottom: 42px;
+  }
+
+  .industrial-cacao-emblem {
+    bottom: -8vw;
+  }
+
+  .industrial-page .industrial-chocolate h2,
+  .industrial-page .industrial-perlweiss h2 {
+    font-size: clamp(29px, 10.4vw, 57px);
+    line-height: 1;
+  }
+
+  .industrial-page .industrial-chocolate h2 {
+    margin: -1vw 0 15px;
+  }
+
+  .industrial-page .industrial-chocolate .translatable {
+    max-width: none;
+  }
+
+  .industrial-perlweiss-copy {
+    padding-top: 28vw;
+  }
+
+  .industrial-perlweiss-copy img {
+    height: auto;
+  }
+
+  .industrial-page .industrial-perlweiss h2 {
+    top: 30px;
+    left: 0;
+  }
+
+  .industrial-perlweiss-bottle {
+    margin-bottom: 0;
+  }
+
+  .industrial-next {
+    margin-inline: 20px;
+  }
+}
