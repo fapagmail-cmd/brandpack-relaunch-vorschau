@@ -1,6 +1,8 @@
 /* Meeting-Entwurf 03 – lokale variable Schriften, unabhängig von Variante 02. */
 @font-face{font-family:Jost;src:url('material/fonts/Jost-VariableFont_wght.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
-.variant-three{font-family:Jost,Arial,sans-serif;font-synthesis:none;--serif:Baskerville,Georgia,serif;--cyan:#00eee5}
+@font-face{font-family:Baskervville;src:url('material/fonts/Baskervville-VariableFont_wght.ttf') format('truetype');font-style:normal;font-weight:400 700;font-display:swap}
+@font-face{font-family:Baskervville;src:url('material/fonts/Baskervville-Italic-VariableFont_wght.ttf') format('truetype');font-style:italic;font-weight:400 700;font-display:swap}
+.variant-three{font-family:Jost,Arial,sans-serif;font-synthesis:none;--serif:Baskervville,Georgia,serif;--cyan:#00eee5}
 .variant-three ::selection{background:var(--cyan);color:#000}
 .variant-three [hidden]{display:none!important}
 .variant-three .skip-link:not(:focus){clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
