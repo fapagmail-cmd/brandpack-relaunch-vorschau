@@ -1,15 +1,22 @@
 /* Update 04.12.2026: current presentation only, historical variants stay intact. */
 /* The top and scrolled headers share the compact logo and navigation sizes. */
-.variant-three .header{position:fixed;inset:0 0 auto;z-index:100;margin:0;padding:2.5vw 3.45vw;min-height:84px;background:rgb(255 255 255 / 50%);transition:padding .35s}
-.variant-three .brand{--brand-height:max(32px,3.1vw);--brand-symbol-height:calc(var(--brand-height) * .8);--word-width:calc(var(--brand-symbol-height) / .335);--brand-symbol-gap:calc(var(--word-width) * .25);position:relative;display:block;width:calc(var(--word-width) + var(--brand-symbol-gap) + var(--brand-symbol-height) * .592);height:var(--brand-height);min-width:0;flex-shrink:0}
+.variant-three{--header-padding-block:2.5vw;--header-min-height:84px;--brand-height:max(32px,3.1vw)}
+.variant-three .header{position:fixed;inset:0 0 auto;z-index:100;margin:0;padding:var(--header-padding-block) 3.45vw;min-height:var(--header-min-height);background:transparent;transition:padding .35s,background-color .35s}
+.variant-three.cases-page .header,.variant-three .header.is-compact{background:#fff}
+.variant-three .brand{--brand-symbol-height:calc(var(--brand-height) * .8);--word-width:calc(var(--brand-symbol-height) / .335);--brand-symbol-gap:calc(var(--word-width) * .25);position:relative;display:block;width:calc(var(--word-width) + var(--brand-symbol-gap) + var(--brand-symbol-height) * .592);height:var(--brand-height);min-width:0;flex-shrink:0}
 .variant-three .brand .brand-word{position:absolute;left:0;top:50%;width:var(--word-width);height:auto;transform:translateY(-50%);transition:opacity .35s,transform .45s}
 .variant-three .brand .brand-symbol{position:absolute;left:calc(var(--word-width) + var(--brand-symbol-gap));top:50%;width:auto;height:var(--brand-symbol-height);transform:translateY(-50%);transition:transform .45s}
-.variant-three .header .main-nav,.variant-three .header .menu-toggle{color:#080808}
+.variant-three .header .brand img{filter:none}
+.variant-three .header{--header-foreground:#080808}
+.variant-three:is(.miele-page,.perlweiss-page,.priorin-page,.rothaus-page,.strategy-page,.industrial-page,.artwork-page) .header:not(.is-compact){--header-foreground:#fff}
+.variant-three .header .main-nav,.variant-three .header .menu-toggle{color:var(--header-foreground)}
+.variant-three:is(.miele-page,.perlweiss-page,.priorin-page,.rothaus-page,.strategy-page,.industrial-page,.artwork-page) .header:not(.is-compact) .brand img{filter:brightness(0) invert(1)}
 .variant-three .header .main-nav{font-size:clamp(13px,1vw,18px)}
 .variant-three .header.is-compact{padding:12px 3.45vw;min-height:64px}
 .variant-three .header.is-compact .brand-word{opacity:0;transform:translate(-20px,-50%);pointer-events:none}
 .variant-three .header.is-compact .brand-symbol{transform:translate(calc(-1 * (var(--word-width) + var(--brand-symbol-gap))),-50%)}
-.variant-three.cases-page .cases-overview{padding-top:110px}
+.variant-three.cases-page .cases-overview{padding-top:max(var(--header-min-height),calc(2 * var(--header-padding-block) + var(--brand-height)))}
+@media(min-width:601px){.cases-page .header .main-nav{margin-right:-.8em}}
 .variant-three .skip-link:focus{z-index:150}
 html{scroll-padding-top:90px}
 .variant-three .legal button{font-size:clamp(13px,1.05vw,18px)}
@@ -75,7 +82,7 @@ html{scroll-padding-top:90px}
 .artwork-finish-background{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover}
 .artwork-page .artwork-finish h2{font-size:5.5vw;font-weight:200;line-height:1}
 @media(max-width:1000px){
- .variant-three .header{padding:20px 3.45vw}
+ .variant-three{--header-padding-block:20px}
  .priorin-story .project-story-copy{padding-top:9vw}
  .work-comparison{align-items:center}
  .work-comparison .translatable{max-width:none}
@@ -83,14 +90,13 @@ html{scroll-padding-top:90px}
  .project-page .rothaus-copy h2{font-size:4.5vw}
 }
 @media(max-width:600px){
- .variant-three .header{padding:16px 20px;min-height:76px}
- .variant-three .brand{--brand-height:32px}
+ .variant-three{--header-padding-block:16px;--header-min-height:76px;--brand-height:32px}
+ .variant-three .header{padding-inline:20px}
  .variant-three .header.is-compact{padding:8px 20px;min-height:60px}
  .variant-three .header .main-nav{font-size:21px}
  .variant-three .header .main-nav.is-open{color:#fff}
  .variant-three .main-nav{top:calc(100% - 1px);left:20px;right:20px}
  .variant-three .header .menu-toggle{font-size:12px}
- .variant-three.cases-page .cases-overview{padding-top:90px}
  .variant-three .discipline{padding:18px 0}
  .variant-three .discipline.is-open .discipline-copy{margin-top:8px}
  .variant-three .discipline-copy .translatable{padding-bottom:4px}
@@ -155,3 +161,5 @@ html{scroll-padding-top:90px}
 @media(max-width:600px){
  .rothaus-main-picture>summary>img{height:calc(100% + .35vw);object-position:70% top}
 }
+
+.perlweiss-video{display:block;width:100%;height:auto;aspect-ratio:4/5;background:#000}

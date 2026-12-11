@@ -1,0 +1,193 @@
+.new-work-page .work-hero-image,
+.new-work-page .full-image {
+  display: block;
+}
+
+.new-work-page .work-intro h1 {
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.new-work-page .work-title-mark::after {
+  width: 52%;
+  background: var(--work-accent);
+}
+
+.new-work-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 3.45vw;
+}
+
+.new-work-copy {
+  padding-right: 5vw;
+}
+
+.new-work-page .new-work-copy h2 {
+  margin-bottom: 1.4vw;
+  font-size: 5.2vw;
+  font-weight: 200;
+  line-height: .96;
+}
+
+.new-work-copy .translatable + .translatable {
+  margin-top: 1em;
+}
+
+.new-work-page .work-return {
+  padding-top: 2vw;
+}
+
+.miele-page {
+  --work-accent: #cd0035;
+  color: #fff;
+  background: #858585;
+}
+
+.miele-page .work-hero {
+  aspect-ratio: 1920 / 1077;
+  background: #000;
+}
+
+.miele-intro-panel {
+  padding-bottom: 4.5vw;
+  background: linear-gradient(#858585, #414043);
+}
+
+.miele-intro-panel .work-intro {
+  padding-bottom: 3.45vw;
+}
+
+.miele-story {
+  padding-block: 3.45vw;
+  background: linear-gradient(#352f2d, #595858);
+}
+
+.miele-story .new-work-copy,
+.tado-finish .new-work-copy {
+  padding-left: 7.25vw;
+}
+
+.miele-story .line-left {
+  --line-color: #dfb99d;
+}
+
+.miele-page .language-toggle {
+  color: #fff;
+}
+
+.tado-page {
+  --work-accent: #ffc400;
+}
+
+.tado-page .work-hero {
+  background: #fff;
+}
+
+.tado-video {
+  background: #fff;
+}
+
+.tado-page .work-emblem {
+  top: calc(100% + .75vw);
+  bottom: auto;
+  width: 8vw;
+}
+
+.tado-pallet {
+  display: grid;
+  align-items: end;
+}
+
+.tado-pallet > * {
+  grid-area: 1 / 1;
+}
+
+.tado-pallet .new-work-pair {
+  position: relative;
+  padding-bottom: 6vw;
+}
+
+.tado-pallet strong {
+  font-size: 1.65em;
+  font-weight: 600;
+}
+
+.pallet-percent {
+  font-size: .78em;
+}
+
+.tado-finish {
+  padding-block: 6vw;
+}
+
+.tado-finish .line-left {
+  --line-color: var(--work-accent);
+}
+
+@media (max-width: 600px) {
+  .miele-page .work-hero {
+    aspect-ratio: auto;
+  }
+
+  .tado-page .work-hero {
+    aspect-ratio: 3 / 2;
+    min-height: 0;
+    height: auto;
+  }
+
+  .tado-page .work-intro {
+    padding-top: 100px;
+  }
+
+  .tado-page .work-emblem {
+    top: calc(100% + 10px);
+    width: 76px;
+  }
+
+  .new-work-pair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+
+  .new-work-copy,
+  .miele-story .new-work-copy,
+  .tado-finish .new-work-copy {
+    padding: 0;
+  }
+
+  .new-work-page .new-work-copy h2 {
+    margin-bottom: 20px;
+    font-size: clamp(31px, 10.1vw, 56px);
+    line-height: 1.02;
+  }
+
+  .miele-intro-panel,
+  .miele-intro-panel .work-intro {
+    padding-bottom: 35px;
+  }
+
+  .miele-story,
+  .tado-finish {
+    padding-block: 35px;
+  }
+
+  .tado-pallet > * {
+    grid-area: auto;
+  }
+
+  .tado-pallet .tado-sketch {
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .tado-pallet .new-work-pair {
+    padding-bottom: 35px;
+  }
+
+  .new-work-page .work-return {
+    padding-block: 10px 24px;
+  }
+}
