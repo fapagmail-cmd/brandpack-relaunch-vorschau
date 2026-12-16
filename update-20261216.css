@@ -1,0 +1,212 @@
+.engineering-page .line-orange {
+  --line-color: #ff9100;
+}
+
+.artwork-finish .line-violet {
+  --line-color: #ae98c8;
+}
+
+.industrial-chocolate .line-right::after {
+  left: 78%;
+  right: -15vw;
+}
+
+.industrial-chocolate .industrial-cacao-emblem {
+  z-index: 0;
+}
+
+.industrial-chocolate h2 {
+  isolation: isolate;
+}
+
+.strategy-page .line-gradient {
+  --line-color: linear-gradient(90deg, #72dfc4, #9690e7);
+}
+
+.strategy-scribble .line-right::after {
+  left: 42%;
+}
+
+.case-manifesto .marked-sand::after {
+  background: #e4c78e;
+}
+
+.nature-feature .marked-sage::after {
+  width: 18vw;
+}
+
+.case-tile.case-dec16 .project-caption h2 {
+  font-weight: 800;
+}
+
+.tile-tado .project-caption {
+  background: #ffcb36ee;
+  color: #080808;
+}
+
+.tile-tado .project-caption h2 {
+  border-bottom-color: #0005;
+}
+
+.tile-genki_range .project-caption {
+  background: #f65e62ed;
+  color: #fff;
+}
+
+.tile-elkos .project-caption {
+  background: #e55b97ed;
+  color: #fff;
+}
+
+.cases-elkos-feature {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 2vw;
+  margin-bottom: 2.4vw;
+}
+
+.cases-elkos-feature .case-tile {
+  margin-bottom: 0;
+}
+
+.cases-page .cases-elkos-feature > h2 {
+  padding-right: 1.65vw;
+  font-size: 4.7vw;
+  font-weight: 200;
+  line-height: .96;
+  text-transform: uppercase;
+}
+
+.cases-elkos-feature .line-right {
+  --line-color: #00c3c6;
+}
+
+.cases-elkos-feature .line-right::after {
+  right: -3vw;
+}
+
+.elkos-pair {
+  padding-bottom: 3.45vw;
+}
+
+.elkos-page .elkos-navigation {
+  padding-block: 4vw 5vw;
+}
+
+.elkos-page .elkos-navigation h2 {
+  margin-bottom: 2vw;
+  font-size: 4.8vw;
+}
+
+.elkos-navigation .translatable + .translatable {
+  margin-top: 1em;
+}
+
+.elkos-navigation .line-elkos {
+  --line-color: #b7c8b9;
+}
+
+.project-page.priorin-page .priorin-copy h1 {
+  font-weight: 600;
+}
+
+.project-page.priorin-page .priorin-story .project-story-title {
+  font-weight: 200;
+}
+
+.rothaus-page .work-hero {
+  aspect-ratio: 1920 / 1081;
+}
+
+.rothaus-intro > .translatable {
+  max-width: 39em;
+}
+
+.line-rothaus-red {
+  --line-color: #b8211b;
+}
+
+.line-rothaus-orange {
+  --line-color: #e15b06;
+}
+
+.rothaus-copy {
+  width: 33%;
+}
+
+.rothaus-copy .translatable {
+  font-size: clamp(14px, 1.16vw, 23px);
+  line-height: 1.24;
+}
+
+@media (min-width: 801px) and (max-width: 1000px) {
+  .rothaus-copy {
+    width: 41%;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 800px) {
+  .rothaus-lead {
+    display: flex;
+    flex-direction: column;
+    background: #130b06;
+  }
+
+  .project-page .rothaus-copy {
+    position: relative;
+    inset: auto;
+    order: -1;
+    width: auto;
+    margin-inline: 10.7%;
+    padding-block: 4vw;
+  }
+}
+
+@media (max-width: 600px) {
+  .industrial-chocolate .line-right::after {
+    right: -21vw;
+  }
+
+  .nature-feature .marked-sage::after {
+    width: 35vw;
+  }
+
+  .cases-elkos-feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  .cases-page .cases-elkos-feature > h2 {
+    padding-right: 0;
+    font-size: 9.8vw;
+    line-height: 1.04;
+  }
+
+  .cases-elkos-feature .line-right::after {
+    right: 0;
+  }
+
+  .elkos-pair {
+    padding-bottom: 24px;
+  }
+
+  .elkos-page .elkos-navigation {
+    padding-block: 36px 44px;
+  }
+
+  .elkos-page .elkos-navigation h2 {
+    margin-bottom: 24px;
+    font-size: 10vw;
+  }
+
+  .rothaus-page .work-hero {
+    aspect-ratio: auto;
+  }
+
+  .rothaus-copy .translatable {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+}
