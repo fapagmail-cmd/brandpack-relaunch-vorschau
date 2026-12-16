@@ -1,0 +1,75 @@
+.lunalaif-page {
+  color: #fff;
+  background: #171328;
+}
+
+.lunalaif-page .header:not(.is-compact) {
+  --header-foreground: #fff;
+}
+
+.lunalaif-page .work-hero-image,
+.lunalaif-page .full-image {
+  display: block;
+}
+
+.lunalaif-intro {
+  padding-block: 5.5vw 7vw;
+  background: linear-gradient(110deg, #423856, #5b497d);
+}
+
+.work-detail .lunalaif-intro h1 {
+  font-weight: 600;
+}
+
+.lunalaif-intro .translatable,
+.lunalaif-gummies .translatable {
+  font-size: clamp(16px, 1.35vw, 26px);
+}
+
+.lunalaif-page .language-toggle {
+  color: #fff;
+}
+
+.lunalaif-gummies {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 2.7vw;
+}
+
+.lunalaif-gummies .translatable {
+  max-width: 39vw;
+}
+
+.lunalaif-gummies .translatable + .translatable {
+  margin-top: 1em;
+}
+
+.lunalaif-gummies .line-right {
+  --line-color: #cb729b;
+}
+
+.lunalaif-gummies .line-right::after {
+  left: 47%;
+  right: -17vw;
+}
+
+@media (max-width: 600px) {
+  .lunalaif-intro {
+    padding-block: 76px 40px;
+  }
+
+  .lunalaif-gummies {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .lunalaif-intro .translatable,
+  .lunalaif-gummies .translatable {
+    max-width: none;
+    font-size: 17px;
+  }
+
+  .lunalaif-gummies .line-right::after {
+    right: -8vw;
+  }
+}
