@@ -1,0 +1,63 @@
+.bcorp-block,
+.bcorp-variant-link {
+  margin-block: 2.5rem 1rem;
+}
+
+.bcorp-content {
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(18px, 2.5vw, 48px);
+}
+
+.bcorp-logo {
+  display: block;
+  width: clamp(66px, 6.5vw, 122px);
+  height: auto;
+  flex: none;
+}
+
+.bcorp-content .translatable {
+  max-width: 34ch;
+  font-size: clamp(15px, 1.2vw, 21px);
+  line-height: 1.4;
+}
+
+.bcorp-compare {
+  display: inline-block;
+  margin-top: 1rem;
+  padding-block: .45rem;
+  font-size: clamp(14px, 1vw, 17px);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.bcorp-fixed {
+  position: fixed;
+  z-index: 20;
+  top: 50%;
+  right: max(8px, 1.75vw);
+  width: clamp(34px, 4.5vw, 86px);
+  transform: translateY(-50%);
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity .2s, visibility 0s .2s;
+}
+
+.bcorp-fixed.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transition-delay: 0s;
+}
+
+@media (max-width: 600px) {
+  .home-bcorp-alternative .disciplines .discipline-inner {
+    margin-right: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bcorp-fixed {
+    transition: none;
+  }
+}

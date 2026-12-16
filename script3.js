@@ -119,7 +119,45 @@ if (introButton && brandIntro) {
     if (event.key === 'Escape') {
       brandIntro.hidden = true;
       introButton.setAttribute('aria-expanded', 'false');
+      if (introButton.hidden) {
+        introButton.closest('.hero').scrollIntoView();
+        introButton.hidden = false;
+      }
       introButton.focus();
     }
   });
+}
+
+const fixedBcorpLogo = document.querySelector('.bcorp-fixed');
+if (introButton) {
+  const hero = introButton.closest('.hero');
+  const disciplines = fixedBcorpLogo && document.querySelector('#disciplines');
+
+  function updateHomepageVisibility() {
+    const headerBottom = pageHeader.getBoundingClientRect().bottom;
+    const heroVisible = hero.getBoundingClientRect().bottom > headerBottom;
+    const disciplineBounds = disciplines?.getBoundingClientRect();
+    introButton.hidden = !heroVisible;
+    if (disciplineBounds) {
+      const visible = disciplineBounds.bottom > headerBottom && disciplineBounds.top < window.innerHeight;
+      fixedBcorpLogo.classList.toggle('is-visible', visible);
+    }
+  }
+
+  window.addEventListener('scroll', updateHomepageVisibility, { passive: true });
+  window.addEventListener('resize', updateHomepageVisibility);
+  window.addEventListener('pageshow', updateHomepageVisibility);
+  updateHomepageVisibility();
+}
+
+const inlineVideo = document.querySelector('video[data-autoplay-in-view]');
+if (inlineVideo) {
+  const observer = new IntersectionObserver(([entry]) => {
+    if (entry.intersectionRatio < .2) return;
+    observer.disconnect();
+    inlineVideo.play().catch(() => {
+      // The visible player controls allow manual playback if autoplay is blocked.
+    });
+  }, { threshold: .2 });
+  observer.observe(inlineVideo);
 }

@@ -93,6 +93,7 @@
 .elkos-page .elkos-navigation h2 {
   margin-bottom: 2vw;
   font-size: 4.8vw;
+  font-weight: 200;
 }
 
 .elkos-navigation .translatable + .translatable {
