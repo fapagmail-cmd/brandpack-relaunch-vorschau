@@ -128,19 +128,18 @@ if (introButton && brandIntro) {
   });
 }
 
-const fixedBcorpLogo = document.querySelector('.bcorp-fixed');
+const fixedBcorpFlag = document.querySelector('.bcorp-fixed');
 if (introButton) {
   const hero = introButton.closest('.hero');
-  const disciplines = fixedBcorpLogo && document.querySelector('#disciplines');
+  const flagEnd = fixedBcorpFlag && document.querySelector('[data-bcorp-flag-end]');
 
   function updateHomepageVisibility() {
     const headerBottom = pageHeader.getBoundingClientRect().bottom;
     const heroVisible = hero.getBoundingClientRect().bottom > headerBottom;
-    const disciplineBounds = disciplines?.getBoundingClientRect();
     introButton.hidden = !heroVisible;
-    if (disciplineBounds) {
-      const visible = disciplineBounds.bottom > headerBottom && disciplineBounds.top < window.innerHeight;
-      fixedBcorpLogo.classList.toggle('is-visible', visible);
+    if (flagEnd) {
+      const visible = !heroVisible && flagEnd.getBoundingClientRect().bottom > headerBottom;
+      fixedBcorpFlag.classList.toggle('is-visible', visible);
     }
   }
 

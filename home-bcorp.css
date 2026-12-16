@@ -35,18 +35,25 @@
   position: fixed;
   z-index: 20;
   top: 50%;
-  right: max(8px, 1.75vw);
-  width: clamp(34px, 4.5vw, 86px);
+  right: 0;
+  padding: clamp(6px, .75vw, 14px);
+  background: #fff;
+  box-shadow: -2px 2px 10px #0002;
   transform: translateY(-50%);
   pointer-events: none;
   visibility: hidden;
   opacity: 0;
-  transition: opacity .2s, visibility 0s .2s;
+  transition: opacity .18s ease-out, visibility 0s .18s;
+}
+
+.bcorp-fixed .bcorp-logo {
+  width: clamp(30px, 4.25vw, 80px);
 }
 
 .bcorp-fixed.is-visible {
   visibility: visible;
   opacity: 1;
+  transition-duration: .85s, 0s;
   transition-delay: 0s;
 }
 
