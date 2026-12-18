@@ -7,130 +7,90 @@
 }
 
 .cureator-content {
-  padding: calc(max(var(--header-min-height), 2 * var(--header-padding-block) + var(--brand-height)) + clamp(30px, 4vw, 80px)) 6.75% 4vw;
+  padding: calc(max(var(--header-min-height), 2 * var(--header-padding-block) + var(--brand-height)) + clamp(30px, 4vw, 80px)) 5% 4vw;
   background: linear-gradient(180deg, #d6e0fa 0%, #fff 47%, #fff8f1 65%, #ffc7a6 100%);
   color: #080808;
 }
 
-.cureator-title,
-.cureator-copy {
+.cureator-story {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 4fr);
+  gap: clamp(14px, 3vw, 55px);
+  width: min(100%, 1120px);
+  margin-inline: auto;
+}
+
+.cureator-text {
+  min-width: 0;
   text-align: center;
 }
 
-.cureator-title {
-  margin: 0 0 .45em 26%;
-  font-size: clamp(20px, 2vw, 38px);
-  font-weight: 600;
-  line-height: 1.15;
+.cureator-title,
+.cureator-copy h2,
+.cureator-outro p {
+  margin: 0 0 .4em;
+  font-family: Jost, Arial, sans-serif;
+  font-size: clamp(28px, 3.75vw, 69px);
+  font-weight: 200;
+  line-height: 1.04;
 }
 
-.cureator-step {
-  display: grid;
-  grid-template-columns: minmax(0, 23fr) minmax(0, 77fr);
-  gap: 3%;
-  align-items: center;
+.cureator-title {
+  margin-bottom: .65em;
 }
 
 .cureator-step + .cureator-step {
-  margin-top: clamp(36px, 5vw, 100px);
-}
-
-.cureator-copy h2,
-.cureator-outro p {
-  margin: 0 0 .23em;
-  font-family: Jost, Arial, sans-serif;
-  font-size: clamp(32px, 4vw, 78px);
-  font-weight: 200;
-  line-height: 1.02;
+  margin-top: clamp(38px, 5vw, 92px);
 }
 
 .cureator-copy p {
   margin: 0;
   font-family: var(--serif);
-  font-size: clamp(17px, 1.76vw, 32px);
+  font-size: clamp(16px, 1.35vw, 26px);
   font-weight: 400;
-  line-height: 1.31;
+  line-height: 1.35;
   text-wrap: pretty;
 }
 
 .cureator-copy p + p {
-  margin-top: .24em;
+  margin-top: .35em;
 }
 
-.cureator-art {
-  position: relative;
-  min-width: 0;
-}
-
-.cureator-art-sequence {
+.cureator-stage {
+  position: sticky;
+  top: max(90px, calc(48vh - 45px));
   display: grid;
-  align-self: stretch;
-  align-content: space-around;
-}
-
-.cureator-frame {
-  position: relative;
-  margin-inline: -16%;
+  width: min(100%, 175px);
   aspect-ratio: 16 / 9;
-  overflow: clip;
+  margin: clamp(42px, 8vw, 130px) auto 0;
 }
 
-.cureator-frame img {
-  display: block;
+.cureator-stage img {
+  grid-area: 1 / 1;
   width: 100%;
   height: auto;
-}
-
-.cureator-frame .cureator-next-frame {
-  position: absolute;
-  inset: 0;
   opacity: 0;
 }
 
-.cureator-pink-frame {
-  width: 90%;
-  margin: 0 0 0 -12%;
-}
-
-.cureator-pink-turned img {
-  transform: translateX(-8%) rotate(42deg);
-  transform-origin: 80% 50%;
-}
-
-.cureator-final-mark img {
-  scale: 1.85;
+.cureator-stage img:first-child {
+  opacity: 1;
 }
 
 .cureator-outro p {
   margin-top: .32em;
   font-family: Jost, Arial, sans-serif;
-  font-size: clamp(27px, 3.9vw, 76px);
+  font-size: clamp(25px, 3.65vw, 68px);
   font-weight: 600;
-  line-height: 1.02;
+  line-height: 1.04;
 }
 
 .cureator-contact {
-  margin-top: clamp(42px, 10vw, 210px);
+  margin-top: clamp(42px, 9vw, 180px);
   text-align: right;
 }
 
 .cureator-contact .contact-link {
   font-size: clamp(15px, 1.45vw, 28px);
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .cureator-frame[data-scroll-frame] {
-    opacity: var(--reveal, 0);
-    translate: 0 calc((1 - var(--reveal, 0)) * 18px);
-  }
-
-  .cureator-frame[data-scroll-frame] .cureator-next-frame {
-    opacity: var(--next-frame, 0);
-  }
-
-  .cureator-frame[data-scroll-frame]:has(.cureator-next-frame) > img:first-child {
-    opacity: calc(1 - var(--next-frame, 0));
-  }
 }
 
 @media (max-width: 640px) {
@@ -139,25 +99,13 @@
     padding-bottom: 32px;
   }
 
-  .cureator-title {
-    margin-left: 0;
+  .cureator-story {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 5fr);
+    gap: 8px;
   }
 
-  .cureator-step {
-    grid-template-columns: 1fr;
-    gap: 7px;
-  }
-
+  .cureator-title,
   .cureator-copy h2 {
-    font-size: clamp(24px, 7vw, 35px);
-  }
-
-  .cureator-art {
-    width: min(190px, 56%);
-    justify-self: center;
-  }
-
-  .cureator-art-sequence {
-    width: min(118px, 36%);
+    font-size: clamp(20px, 5.65vw, 35px);
   }
 }

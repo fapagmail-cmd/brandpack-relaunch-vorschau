@@ -4,22 +4,38 @@
 }
 
 .bcorp-content {
-  display: flex;
-  align-items: flex-end;
-  gap: clamp(18px, 2.5vw, 48px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.15fr);
+  align-items: end;
+  gap: clamp(18px, 5vw, 100px);
+  width: min(100%, 1050px);
+  padding-block: clamp(20px, 4vw, 76px);
 }
 
 .bcorp-logo {
   display: block;
-  width: clamp(66px, 6.5vw, 122px);
   height: auto;
-  flex: none;
 }
 
-.bcorp-content .translatable {
-  max-width: 34ch;
-  font-size: clamp(15px, 1.2vw, 21px);
-  line-height: 1.4;
+.bcorp-certification {
+  font-size: clamp(15px, 3.2vw, 54px);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.bcorp-certification .bcorp-logo {
+  width: min(100%, 235px);
+  margin-top: .35em;
+}
+
+.bcorp-content p {
+  margin: 0 0 1.15em;
+  padding-bottom: .85em;
+  border-bottom: .34em solid currentColor;
+  font-size: clamp(16px, 3vw, 49px);
+  font-weight: 700;
+  line-height: 1.15;
+  text-wrap: pretty;
 }
 
 .bcorp-compare {

@@ -1,0 +1,150 @@
+.agency-page .header {
+  background: #fff;
+}
+
+.agency-page main {
+  padding-top: max(var(--header-min-height), calc(2 * var(--header-padding-block) + var(--brand-height)));
+}
+
+.agency-intro {
+  margin: clamp(44px, 5vw, 100px) 10.7% clamp(40px, 4vw, 80px);
+}
+
+.agency-intro h1,
+.agency-feature h2 {
+  margin: 0 0 .45em;
+  font-size: clamp(34px, 4.65vw, 90px);
+  font-weight: 600;
+  line-height: .99;
+}
+
+.agency-intro-copy,
+.agency-feature {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 62px);
+}
+
+.agency-intro-copy p,
+.agency-feature p {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(16px, 1.35vw, 26px);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.agency-feature p + p {
+  margin-top: .9em;
+}
+
+.agency-building {
+  position: relative;
+  margin: 0;
+}
+
+.agency-building > img:first-child,
+.agency-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.agency-emblem {
+  position: absolute;
+  top: 0;
+  right: 3.45%;
+  width: clamp(62px, 10vw, 190px);
+  height: auto;
+  transform: translateY(-50%);
+}
+
+.agency-page .disciplines {
+  margin-block: clamp(35px, 4.5vw, 86px);
+}
+
+.agency-page .ribbon,
+.agency-page .role .more-link,
+.agency-page .main-nav a[aria-current] {
+  background-color: #fff65c;
+}
+
+.agency-page .role .more-link {
+  color: #080808;
+}
+
+.agency-feature {
+  align-items: end;
+  margin: clamp(40px, 5vw, 98px) 3.45%;
+}
+
+.agency-feature h2 {
+  font-weight: 200;
+  letter-spacing: -.025em;
+}
+
+.agency-feature .agency-mark {
+  position: relative;
+  isolation: isolate;
+}
+
+.agency-mark::after {
+  position: absolute;
+  right: -1vw;
+  bottom: .17em;
+  z-index: -1;
+  width: 50%;
+  height: .13em;
+  background: #fff65c;
+  content: '';
+}
+
+.agency-studio {
+  align-items: center;
+  margin-top: clamp(55px, 8vw, 150px);
+}
+
+.agency-studio .agency-feature-copy {
+  padding-inline: 7vw 4vw;
+}
+
+.agency-studio .agency-mark::after {
+  right: auto;
+  left: -7vw;
+  width: calc(100% + 7vw);
+}
+
+.agency-map {
+  margin-bottom: clamp(55px, 18vw, 350px);
+}
+
+.agency-map iframe {
+  display: block;
+  width: 100%;
+  height: clamp(300px, 45vw, 865px);
+  border: 0;
+  filter: grayscale(1);
+}
+
+@media (max-width: 700px) {
+  .agency-intro {
+    margin-inline: 20px;
+  }
+
+  .agency-intro-copy,
+  .agency-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .agency-feature {
+    margin-inline: 20px;
+  }
+
+  .agency-studio .agency-feature-copy {
+    padding-inline: 0;
+  }
+
+  .agency-mark::after {
+    right: 0;
+  }
+}
