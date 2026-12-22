@@ -161,3 +161,15 @@ if (inlineVideo) {
   }, { threshold: .2 });
   observer.observe(inlineVideo);
 }
+
+const genkiCopy = document.querySelector('#genki-project-copy');
+if (genkiCopy) {
+  const genkiTile = genkiCopy.closest('.case-tile');
+  const genkiToggles = genkiTile.querySelectorAll('[aria-controls="genki-project-copy"]');
+  genkiToggles.forEach(toggle => toggle.addEventListener('click', () => {
+    const expanded = genkiCopy.hidden;
+    genkiCopy.hidden = !expanded;
+    genkiTile.classList.toggle('is-expanded', expanded);
+    genkiToggles.forEach(button => button.setAttribute('aria-expanded', String(expanded)));
+  }));
+}
