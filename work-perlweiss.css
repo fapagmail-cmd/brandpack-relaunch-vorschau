@@ -52,28 +52,6 @@
   line-height: 1.35;
 }
 
-.perlweiss-film {
-  position: relative;
-  min-width: 0;
-}
-
-.perlweiss-film-label {
-  position: absolute;
-  z-index: 1;
-  top: 10%;
-  right: -5%;
-  left: 26%;
-  padding: .2em .45em .2em .75em;
-  background: #d64bb9cc;
-  color: #fff;
-  font-size: clamp(20px, 4vw, 76px);
-  font-weight: 600;
-  letter-spacing: .3em;
-  line-height: 1.1;
-  text-align: center;
-  pointer-events: none;
-}
-
 .perlweiss-page .perlweiss-story .line-right::after {
   right: -9vw;
 }
@@ -105,10 +83,6 @@
   .perlweiss-page .perlweiss-headline {
     font-size: clamp(27px, 8.6vw, 50px);
     line-height: 1.04;
-  }
-
-  .perlweiss-film-label {
-    right: 0;
   }
 
   .perlweiss-page .perlweiss-story .line-right::after {

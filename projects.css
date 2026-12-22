@@ -48,7 +48,7 @@
 .salthouse-main{background:#d5e2ee}
 .salt-intro{display:grid;grid-template-columns:1fr 1fr;gap:3.45vw;align-items:center;padding-block:2.8vw 5vw}
 .salt-copy{padding-left:.5vw}
-.project-page .salt-copy h1{font-size:5.2vw;line-height:.98;text-transform:uppercase}
+.project-page .salt-copy h1{font-size:5.2vw;font-weight:200;line-height:.98;text-transform:uppercase}
 .salt-copy .translatable{max-width:41vw}
 .salt-sea{background:#7db2c0 url('material/work-salthouse/brp_work_salthouse_sortiment_bg.jpg?v=20261222-4') center top/100% auto no-repeat}
 .salt-range>:is(summary,.work-image-picture){height:81vw;overflow:hidden}
