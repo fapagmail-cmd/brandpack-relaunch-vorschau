@@ -1,5 +1,5 @@
 // Native Details bleiben auch ohne JavaScript über Bildklick und Tastatur bedienbar.
-document.querySelectorAll('.work-image').forEach(panel => {
+document.querySelectorAll('details.work-image').forEach(panel => {
   const summary = panel.querySelector('summary');
   const close = panel.querySelector('.image-info-close');
   close.addEventListener('click', () => {

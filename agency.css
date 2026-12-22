@@ -109,6 +109,7 @@
 }
 
 .agency-studio .agency-mark::after {
+  bottom: -.09em;
   right: auto;
   left: -7vw;
   width: calc(100% + 7vw);

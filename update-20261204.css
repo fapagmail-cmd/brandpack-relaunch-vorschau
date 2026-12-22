@@ -150,15 +150,15 @@ html{scroll-padding-top:90px}
 }
 
 /* Crop the thin artifact on the bottom edge of the Rothaus source image. */
-.rothaus-main-picture>summary{overflow:hidden}
-.rothaus-main-picture>summary>img{aspect-ratio:1920/1868;object-fit:cover;object-position:center top}
+.rothaus-main-picture>:is(summary,.work-image-picture){overflow:hidden}
+.rothaus-main-picture>:is(summary,.work-image-picture)>img{aspect-ratio:1920/1868;object-fit:cover;object-position:center top}
 .rothaus-lower{position:relative}
 .rothaus-lead:not(:has(.rothaus-main-picture[open])) + .rothaus-lower::before{
  content:'';position:absolute;inset:-10px 0 auto;height:20px;pointer-events:none;
  background:inherit;mask-image:linear-gradient(transparent,#000 40% 60%,transparent);
 }
 @media(max-width:600px){
- .rothaus-main-picture>summary>img{height:calc(100% + .35vw);object-position:70% top}
+ .rothaus-main-picture>:is(summary,.work-image-picture)>img{height:calc(100% + .35vw);object-position:70% top}
 }
 
 .perlweiss-video{display:block;width:100%;height:auto;aspect-ratio:4/5;background:#000}

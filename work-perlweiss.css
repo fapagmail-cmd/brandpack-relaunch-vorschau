@@ -88,7 +88,7 @@
 }
 
 .perlweiss-image-pair > img,
-.perlweiss-image-pair .work-image > summary > img {
+.perlweiss-image-pair .work-image > :is(summary, .work-image-picture) > img {
   display: block;
   width: 100%;
   height: auto;

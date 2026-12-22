@@ -20,14 +20,14 @@
 .priorin-page{--project-accent:#ec8491}
 .floating-item{position:absolute;z-index:1}
 .floating-item[open]{z-index:5}
-.floating-item>summary{position:relative;isolation:isolate;width:100%}
-.floating-item>summary>img{width:100%;height:auto;filter:drop-shadow(.8vw 1.1vw 1vw #6d344220)}
+.floating-item>:is(summary,.work-image-picture){position:relative;isolation:isolate;width:100%}
+.floating-item>:is(summary,.work-image-picture)>img{width:100%;height:auto;filter:drop-shadow(.8vw 1.1vw 1vw #6d344220)}
 .priorin-bottle-one{left:10%;top:14vw;width:45%}
 .priorin-bottle-two{right:10%;top:52vw;width:42%}
 .priorin-gummy-one{left:39%;top:-2.2vw;width:9%;z-index:3}
 .priorin-gummy-two{left:64%;top:34vw;width:10%;z-index:3}
 .priorin-gummy-three{left:33%;top:107vw;width:10%;z-index:3}
-.priorin-gummy-three>summary::before{content:'';position:absolute;inset:auto -12% -3% 12%;height:17%;border-radius:50%;background:#824c3933;filter:blur(.4vw);z-index:-1;transform:skewX(-25deg)}
+.priorin-gummy-three>:is(summary,.work-image-picture)::before{content:'';position:absolute;inset:auto -12% -3% 12%;height:17%;border-radius:50%;background:#824c3933;filter:blur(.4vw);z-index:-1;transform:skewX(-25deg)}
 .floating-item .image-info{z-index:8;right:15px;bottom:15px}
 .priorin-stage .floating-item[class*="gummy"] .image-info{top:calc(100% + 12px);bottom:auto;right:0;width:clamp(300px,28vw,440px);max-width:none}
 .floating-item .image-info-hint{right:10px;bottom:10px}
@@ -50,13 +50,13 @@
 .salt-copy{padding-left:.5vw}
 .project-page .salt-copy h1{font-size:5.2vw;line-height:.98;text-transform:uppercase}
 .salt-copy .translatable{max-width:41vw}
-.salt-sea{background:#7db2c0 url('material/work-salthouse/brp_work_salthouse_sortiment_bg.jpg') center top/100% auto no-repeat}
-.salt-range>summary{height:81vw;overflow:hidden}
-.salt-range>summary>img{width:100%;height:auto}
+.salt-sea{background:#7db2c0 url('material/work-salthouse/brp_work_salthouse_sortiment_bg.jpg?v=20261222-4') center top/100% auto no-repeat}
+.salt-range>:is(summary,.work-image-picture){height:81vw;overflow:hidden}
+.salt-range>:is(summary,.work-image-picture)>img{width:100%;height:auto}
 .salt-sea .project-story{position:relative;margin-top:-3.5vw;padding-bottom:7vw}
 .salthouse-page .project-story-title{font-weight:200}
 .salt-sea .project-story-mark::after{background:#c9e76f}
-.project-page .project-detail-pair .work-image>summary>img{aspect-ratio:875/894;object-fit:cover}
+.project-page .project-detail-pair .work-image>:is(summary,.work-image-picture)>img{aspect-ratio:875/894;object-fit:cover}
 @media(max-width:1000px){
  .floating-item .image-info{position:absolute;left:auto;right:10px;bottom:10px;width:300px;max-width:none;box-shadow:0 8px 30px #0001;background:rgba(255,255,255,.97)}
  .project-intro-copy .translatable{font-size:16px;line-height:1.4}
@@ -82,8 +82,8 @@
  .priorin-copy{position:relative;inset:auto;order:-1;margin-inline:20px;z-index:2}
  .priorin-copy h1{white-space:normal}
  .floating-item{position:relative;inset:auto;width:auto;margin-inline:20px}
- .floating-item>summary{position:relative;inset:auto;width:auto}
- .floating-item>summary>img{width:100%;filter:drop-shadow(4px 8px 9px #6d344220)}
+ .floating-item>:is(summary,.work-image-picture){position:relative;inset:auto;width:auto}
+ .floating-item>:is(summary,.work-image-picture)>img{width:100%;filter:drop-shadow(4px 8px 9px #6d344220)}
  .priorin-bottle-one{width:77%;margin:12px auto 0}
  .priorin-bottle-two{width:75%;margin:-5px 20px 0 auto}
  .priorin-gummy-one{width:20%;align-self:flex-end;margin:-14px 28px 0 0}
@@ -101,16 +101,16 @@
  .rothaus-copy .translatable{font-size:17px;line-height:1.5}
  .rothaus-copy .project-heading-mark::after{left:0;right:0}
  .rothaus-lead{display:flex;flex-direction:column;background:#130b06}
- .rothaus-main-picture>summary{overflow:hidden;aspect-ratio:1/1.1}
- .rothaus-main-picture>summary>img{height:100%;width:100%;object-fit:cover;object-position:70% center}
+ .rothaus-main-picture>:is(summary,.work-image-picture){overflow:hidden;aspect-ratio:1/1.1}
+ .rothaus-main-picture>:is(summary,.work-image-picture)>img{height:100%;width:100%;object-fit:cover;object-position:70% center}
  .rothaus-lower{padding-top:0}
  .salthouse-page .header .main-nav.is-open{color:#fff}
  .salt-intro{grid-template-columns:1fr;gap:32px;padding-top:76px;padding-bottom:35px}
  .salt-copy{padding-left:0}
  .project-page .salt-copy h1{font-size:10.8vw}
  .salt-copy .translatable{max-width:none}
- .salt-range>summary{height:90vw}
- .salt-range>summary>img{width:100%;height:auto}
+ .salt-range>:is(summary,.work-image-picture){height:90vw}
+ .salt-range>:is(summary,.work-image-picture)>img{width:100%;height:auto}
  .salt-sea .project-story{margin-top:0;padding-top:18px;padding-bottom:45px}
  .salthouse-page .project-story-title{font-weight:200}
 }
@@ -120,8 +120,8 @@
  .priorin-copy{position:relative;inset:auto;order:-1;margin-inline:20px;z-index:2}
  .priorin-copy h1{white-space:normal}
  .floating-item{position:relative;inset:auto;width:auto;margin-inline:20px}
- .floating-item>summary{position:relative;inset:auto;width:auto}
- .floating-item>summary>img{width:100%;filter:drop-shadow(4px 8px 9px #6d344220)}
+ .floating-item>:is(summary,.work-image-picture){position:relative;inset:auto;width:auto}
+ .floating-item>:is(summary,.work-image-picture)>img{width:100%;filter:drop-shadow(4px 8px 9px #6d344220)}
  .priorin-bottle-one{width:77%;margin:12px auto 0}
  .priorin-bottle-two{width:75%;margin:-5px 20px 0 auto}
  .priorin-gummy-one{width:20%;align-self:flex-end;margin:-14px 28px 0 0}
@@ -134,4 +134,49 @@
  .priorin-stage .priorin-gummy-two.floating-item .image-info{margin-left:-8px}
  .priorin-stage .priorin-gummy-three.floating-item .image-info{margin-left:calc(20px - 39vw)}
  .priorin-main .project-story{padding-top:20px}
+}
+
+.salt-sea .project-story-copy > .translatable {
+  max-width: 46ch;
+  margin-top: clamp(14px, 2vw, 36px);
+  font-family: var(--serif);
+  font-size: clamp(16px, 1.35vw, 26px);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+@media (min-width: 601px) {
+  .salthouse-page .salt-intro,
+  .salthouse-page .salt-sea .project-story {
+    align-items: end;
+  }
+}
+
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 601px) {
+    .priorin-page .priorin-story {
+      row-gap: clamp(18px, 1.3vw, 30px);
+    }
+
+    .priorin-page .priorin-story-pictures,
+    .priorin-page .priorin-story .project-story-copy {
+      display: grid;
+      grid-row: span 2;
+      grid-template-rows: subgrid;
+      gap: inherit;
+      align-self: stretch;
+    }
+
+    .priorin-page .priorin-story .project-story-copy {
+      padding-top: 0;
+    }
+
+    .priorin-page .priorin-story .project-story-title {
+      align-self: end;
+    }
+
+    .priorin-page .priorin-story .project-story-copy > .translatable {
+      margin-top: 0;
+    }
+  }
 }
