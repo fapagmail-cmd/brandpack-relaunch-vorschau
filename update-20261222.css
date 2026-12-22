@@ -1,0 +1,173 @@
+.home-current .hero-copy {
+  position: absolute;
+  top: 38%;
+  inset-inline: 10.7% 6%;
+  color: #fff;
+}
+
+.home-current .hero-copy h1 {
+  position: static;
+  max-width: none;
+}
+
+.home-current .hero-copy p {
+  margin: .45em 0 0;
+  font: 400 clamp(16px, 1.65vw, 32px)/1.06 var(--serif);
+}
+
+.home-current .discipline-teaser,
+.home-current .case-teaser,
+.home-current .role-copy {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+}
+
+.home-current .discipline-teaser {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.home-current .bcorp-block {
+  margin-block: clamp(24px, 4vw, 76px) 0;
+}
+
+.home-current .bcorp-content {
+  width: min(100%, clamp(260px, 24vw, 460px));
+  grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+  gap: 5%;
+  padding: 0;
+}
+
+.home-current .bcorp-certification {
+  container-type: inline-size;
+  text-align: center;
+}
+
+.home-current .bcorp-certification span {
+  display: block;
+  font-size: 19cqi;
+}
+
+.home-current .bcorp-certification .bcorp-logo {
+  width: 100%;
+  margin-top: 5%;
+}
+
+.home-current .bcorp-content p {
+  font-size: clamp(13px, 1.1vw, 21px);
+  margin-bottom: 11%;
+  padding-bottom: .6em;
+}
+
+.home-current .case-teaser {
+  font-size: clamp(14px, .94vw, 18px);
+  line-height: 1.25;
+}
+
+.home-current .case-priorin .project-image-link {
+  overflow: hidden;
+}
+
+.home-current .case-priorin .project-image-link img {
+  transform: scaleX(1.003);
+}
+
+.home-current .work .more-link {
+  text-align: center;
+  text-indent: .27em;
+  letter-spacing: .27em;
+}
+
+.home-current .role-link {
+  margin-top: 2vw;
+}
+
+.home-current .clients {
+  padding-top: clamp(24px, 4vw, 75px);
+}
+
+.home-current .client-grid .client:not(a):hover {
+  opacity: 1;
+}
+
+.home-current .contact {
+  display: block;
+  margin: clamp(24px, 5vw, 96px) 10.7% clamp(28px, 4vw, 76px);
+}
+
+.home-current .contact-link {
+  display: list-item;
+  width: fit-content;
+  cursor: pointer;
+}
+
+.home-current .contact-details {
+  display: grid;
+  justify-items: start;
+  gap: .55em;
+  width: fit-content;
+  max-width: 100%;
+  padding: .8em 1em;
+  background: #f3f3f3;
+  font-size: clamp(16px, 1.25vw, 24px);
+  overflow-wrap: anywhere;
+}
+
+.home-current .contact-details a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.home-current .footer {
+  font-family: Jost, Arial, sans-serif;
+}
+
+.home-current .footer-nav,
+.home-current .legal button {
+  font-weight: 600;
+}
+
+@media (min-width: 601px) {
+  .home-current :is(.case-priorin, .case-forest) .project-caption h3 {
+    border-bottom-color: #fff;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-current .hero-image {
+    object-position: 89% center;
+  }
+
+  .variant-three.home-current .hero::before {
+    display: block;
+    background: linear-gradient(90deg, #000a, #0003);
+  }
+
+  .home-current .hero-copy {
+    top: 39%;
+    inset-inline: 20px;
+  }
+
+  .home-current .hero-copy p {
+    max-width: 26ch;
+    font-size: 18px;
+    line-height: 1.2;
+  }
+
+  .home-current .hero-copy p br {
+    display: none;
+  }
+
+  .home-current .role-link {
+    margin-top: 16px;
+  }
+
+  .home-current .role-copy {
+    padding-right: 0;
+  }
+
+  .home-current .contact {
+    margin-inline: var(--gutter);
+  }
+}

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 106.53 106.79">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        mask: url(#mask);
+      }
+
+      .st1 {
+        filter: url(#luminosity-noclip);
+      }
+
+      .st2 {
+        filter: url(#luminosity-noclip1);
+      }
+
+      .st3 {
+        mix-blend-mode: darken;
+      }
+
+      .st3, .st4 {
+        fill: #1b1b19;
+      }
+
+      .st5 {
+        isolation: isolate;
+      }
+
+      .st6 {
+        mask: url(#mask-1);
+      }
+
+      .st7 {
+        fill: #fff;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: .53px;
+      }
+
+      .st4 {
+        font-family: Termina-Demi, Termina;
+        font-size: 20.01px;
+        font-weight: 300;
+      }
+
+      .st8 {
+        fill: #0fa2e3;
+      }
+
+      .st9 {
+        fill: url(#Unbenannter_Verlauf_18);
+      }
+
+      .st10 {
+        fill: url(#Unbenannter_Verlauf_42);
+      }
+
+      .st11 {
+        display: none;
+      }
+    </style>
+    <filter id="luminosity-noclip" x="1.18" y="1.68" width="103.15" height="103.15" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <filter id="luminosity-noclip1" x="1.18" y="1.68" width="103.14" height="103.14" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <mask id="mask-1" x="1.18" y="1.68" width="103.14" height="103.14" maskUnits="userSpaceOnUse">
+      <g class="st2">
+        <text class="st4" transform="translate(18.37 49.96)"><tspan x="0" y="0">PERL</tspan><tspan x="-7.29" y="19.55">WEISS</tspan></text>
+      </g>
+    </mask>
+    <linearGradient id="Unbenannter_Verlauf_18" data-name="Unbenannter Verlauf 18" x1="18.83" y1="87.18" x2="76.07" y2="29.94" gradientTransform="translate(100.69 -4.37) rotate(84.49)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ccc"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="mask" x="1.18" y="1.68" width="103.15" height="103.15" maskUnits="userSpaceOnUse">
+      <g class="st1">
+        <g>
+          <g class="st6">
+            <g class="st11">
+              <circle class="st9" cx="52.75" cy="53.25" r="51.57" transform="translate(-5.32 100.65) rotate(-84.49)"/>
+            </g>
+          </g>
+          <text class="st4" transform="translate(18.37 49.96)"><tspan x="0" y="0">PERL</tspan><tspan x="-7.29" y="19.55">WEISS</tspan></text>
+        </g>
+      </g>
+    </mask>
+    <linearGradient id="Unbenannter_Verlauf_42" data-name="Unbenannter Verlauf 42" x1="16.29" y1="89.72" x2="89.22" y2="16.79" gradientTransform="translate(100.69 -4.37) rotate(84.49)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5f61a3"/>
+      <stop offset="1" stop-color="#2d3587"/>
+    </linearGradient>
+  </defs>
+  <g class="st5">
+    <g id="Ebene_1">
+      <g>
+        <g class="st0">
+          <g>
+            <circle class="st8" cx="52.75" cy="53.25" r="51.57" transform="translate(-5.32 100.65) rotate(-84.49)"/>
+            <circle class="st10" cx="52.75" cy="53.25" r="51.57" transform="translate(-5.32 100.65) rotate(-84.49)"/>
+            <circle class="st3" cx="52.75" cy="53.25" r="51.57"/>
+          </g>
+        </g>
+        <g>
+          <path class="st7" d="M35.88,40.77c0,3.1-2.4,4.74-5.99,4.74h-6.38v4.51h-3.19v-13.98h9.57C33.48,36.04,35.88,37.71,35.88,40.77ZM32.62,40.79c0-1.6-1.2-2.08-2.99-2.08h-6.12v4.16h6.12C31.42,42.87,32.62,42.39,32.62,40.79Z"/>
+          <path class="st7" d="M52.76,47.34v2.68h-14.4v-13.98h14.2v2.67h-11.03v2.88h9.21v2.68h-9.21v3.07H52.76Z"/>
+          <path class="st7" d="M67.76,50.02l-4.01-4.75h-5.06v4.75h-3.17v-13.98h9.65c3.41,0,5.99,1.57,5.99,4.61,0,2.38-1.58,3.86-3.9,4.4l4.32,4.97H67.76ZM64.99,42.63c1.67,0,2.91-.4,2.91-1.96s-1.24-1.96-2.91-1.96h-6.32v3.92H64.99Z"/>
+          <path class="st7" d="M87.22,47.26v2.76h-13.08v-13.98h3.19v11.22H87.22Z"/>
+          <path class="st7" d="M35.57,55.55l-5.11,13.98h-3.26l-3.68-10.55-3.71,10.55h-3.22l-5.11-13.98h3.35l3.44,10.35,3.74-10.35h3.09l3.72,10.35,3.45-10.35H35.57Z"/>
+          <path class="st7" d="M52.15,66.85v2.68h-14.4v-13.98h14.2v2.67h-11.02v2.88h9.2v2.68h-9.2v3.07H52.15Z"/>
+          <path class="st7" d="M54.91,69.53v-13.98h3.2v13.98H54.91Z"/>
+          <path class="st7" d="M76.7,65.3c0,2.75-2.61,4.67-7.57,4.67-3.53,0-6.41-1-8.55-2.82l1.84-2.17c1.72,1.58,3.94,2.31,6.79,2.31s4.28-.54,4.28-1.69-1.44-1.48-4.66-1.76c-3.99-.34-7.71-1.22-7.71-4.22s3.12-4.51,7.43-4.51c3.06,0,5.7.76,7.47,2.14l-1.75,2.21c-1.54-1.18-3.44-1.66-5.72-1.67-1.89-.02-4.21.31-4.21,1.59,0,1.2,2,1.32,4.77,1.54C73.57,61.28,76.7,62.22,76.7,65.3Z"/>
+          <path class="st7" d="M94.14,65.3c0,2.75-2.61,4.67-7.57,4.67-3.53,0-6.41-1-8.55-2.82l1.84-2.17c1.72,1.58,3.94,2.31,6.79,2.31s4.28-.54,4.28-1.69-1.44-1.48-4.66-1.76c-3.99-.34-7.71-1.22-7.71-4.22s3.12-4.51,7.43-4.51c3.06,0,5.7.76,7.48,2.14l-1.76,2.21c-1.54-1.18-3.44-1.66-5.72-1.67-1.89-.02-4.21.31-4.21,1.59,0,1.2,2,1.32,4.77,1.54C91.01,61.28,94.14,62.22,94.14,65.3Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -129,14 +129,15 @@ if (introButton && brandIntro) {
 }
 
 const fixedBcorpFlag = document.querySelector('.bcorp-fixed');
-if (introButton) {
-  const hero = introButton.closest('.hero');
+const homeEmblem = document.querySelector('[data-home-emblem], button.emblem');
+if (homeEmblem) {
+  const hero = homeEmblem.closest('.hero');
   const flagEnd = fixedBcorpFlag && document.querySelector('[data-bcorp-flag-end]');
 
   function updateHomepageVisibility() {
     const headerBottom = pageHeader.getBoundingClientRect().bottom;
     const heroVisible = hero.getBoundingClientRect().bottom > headerBottom;
-    introButton.hidden = !heroVisible;
+    homeEmblem.hidden = !heroVisible;
     if (flagEnd) {
       const visible = !heroVisible && flagEnd.getBoundingClientRect().bottom > headerBottom;
       fixedBcorpFlag.classList.toggle('is-visible', visible);

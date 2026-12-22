@@ -11,6 +11,8 @@
 .variant-three:is(.miele-page,.perlweiss-page,.priorin-page,.rothaus-page,.strategy-page,.industrial-page,.artwork-page) .header:not(.is-compact){--header-foreground:#fff}
 .variant-three .header .main-nav,.variant-three .header .menu-toggle{color:var(--header-foreground)}
 .variant-three .header .main-nav{font-size:clamp(13px,1vw,18px)}
+.variant-three .main-nav a[href$="agency.html"]::after{background:#fff65c}
+.variant-three .main-nav a[href$="cureators.html"]::after{background:#54f0bc}
 .variant-three .header.is-compact{padding:12px 3.45vw;min-height:64px}
 .variant-three .header.is-compact .brand-word{opacity:0;transform:translate(-20px,-50%);pointer-events:none}
 .variant-three .header.is-compact .brand-symbol{transform:translate(calc(-1 * (var(--word-width) + var(--brand-symbol-gap))),-50%)}
@@ -29,9 +31,7 @@ html{scroll-padding-top:90px}
 .variant-three .discipline.is-open .discipline-copy{grid-template-rows:1fr;margin-top:.35vw;visibility:visible;opacity:1;transition-delay:0s}
 .variant-three .discipline-copy .language-toggle{top:0;right:0}
 .variant-three .emblem{padding:0;border:0;background:none;cursor:pointer}
-.variant-three .emblem img,.variant-three .discipline-emblem img,.variant-three .work-emblem img{animation:emblem-sway 7s ease-in-out infinite;transform-origin:center}
 .variant-three .emblem:hover,.variant-three .discipline-emblem:hover img{transform:none}
-@keyframes emblem-sway{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(12deg)}}
 .brand-intro{padding-top:6vw;padding-bottom:1vw;animation:reveal-intro .35s ease}
 .brand-intro .eyebrow{font-size:clamp(12px,1vw,18px);margin-bottom:1.5vw}
 .brand-intro h2{font-size:clamp(32px,4.5vw,86px);font-weight:200;line-height:1.06;margin-bottom:2vw}
@@ -134,7 +134,7 @@ html{scroll-padding-top:90px}
 }
 @media(prefers-reduced-motion:reduce){
  .variant-three .header,.variant-three .header *,.variant-three .discipline-copy{transition:none!important}
- .variant-three .emblem img,.variant-three .discipline-emblem img,.variant-three .work-emblem img,.brand-intro{animation:none}
+ .brand-intro{animation:none}
 }
 
 .rothaus-main{background:#000}
