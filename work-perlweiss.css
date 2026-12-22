@@ -1,0 +1,121 @@
+.perlweiss-page .header:not(.is-compact) .brand img {
+  filter: brightness(0) invert(1);
+}
+
+.perlweiss-page .work-intro h1 {
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.perlweiss-page .perlweiss-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 2.4vw, 46px);
+  align-items: end;
+}
+
+.perlweiss-page .perlweiss-headline {
+  margin: 0 0 .25em;
+  font-size: clamp(28px, 5vw, 96px);
+  font-weight: 200;
+  letter-spacing: -.035em;
+  line-height: .96;
+  text-transform: uppercase;
+}
+
+.perlweiss-anniversary .translatable {
+  max-width: 46ch;
+  font-size: clamp(16px, 1.15vw, 23px);
+  line-height: 1.35;
+}
+
+.perlweiss-wide {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.perlweiss-full-sequence {
+  display: grid;
+  gap: clamp(12px, 2.4vw, 46px);
+  margin-top: clamp(18px, 1.5vw, 30px);
+}
+
+.perlweiss-story {
+  margin-top: clamp(30px, 4vw, 76px);
+}
+
+.perlweiss-copy {
+  margin-top: clamp(20px, 2vw, 38px);
+  margin-bottom: clamp(24px, 2.8vw, 54px);
+  font-size: clamp(16px, 1.15vw, 23px);
+  line-height: 1.35;
+}
+
+.perlweiss-film {
+  position: relative;
+  min-width: 0;
+}
+
+.perlweiss-film-label {
+  position: absolute;
+  z-index: 1;
+  top: 10%;
+  right: -5%;
+  left: 26%;
+  padding: .2em .45em .2em .75em;
+  background: #d64bb9cc;
+  color: #fff;
+  font-size: clamp(20px, 4vw, 76px);
+  font-weight: 600;
+  letter-spacing: .3em;
+  line-height: 1.1;
+  text-align: center;
+  pointer-events: none;
+}
+
+.perlweiss-page .perlweiss-story .line-right::after {
+  right: -9vw;
+}
+
+.perlweiss-page .perlweiss-shape .line-left::after {
+  left: -7.25vw;
+}
+
+.perlweiss-image-pair {
+  align-items: stretch;
+  margin-bottom: clamp(18px, 2vw, 38px);
+}
+
+.perlweiss-image-pair > img,
+.perlweiss-image-pair .work-image > summary > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 871 / 894;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .perlweiss-page .perlweiss-pair {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .perlweiss-page .perlweiss-headline {
+    font-size: clamp(27px, 8.6vw, 50px);
+    line-height: 1.04;
+  }
+
+  .perlweiss-film-label {
+    right: 0;
+  }
+
+  .perlweiss-page .perlweiss-story .line-right::after {
+    right: 0;
+  }
+
+  .perlweiss-page .perlweiss-shape .line-left::after {
+    left: 0;
+  }
+}
