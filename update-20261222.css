@@ -12,18 +12,18 @@
 
 .home-current .hero-copy p {
   margin: .45em 0 0;
-  font: 400 clamp(16px, 1.65vw, 32px)/1.06 var(--serif);
+  font: 400 clamp(13px, 1.2vw, 23px)/1.15 var(--serif);
 }
 
-.home-current .discipline-teaser,
+:is(.home-current, .agency-page) .discipline-teaser,
 .home-current .case-teaser,
-.home-current .role-copy {
+:is(.home-current, .agency-page) .role-copy {
   margin: 0;
   font-family: var(--serif);
   font-weight: 400;
 }
 
-.home-current .discipline-teaser {
+:is(.home-current, .agency-page) .discipline-teaser {
   min-height: 0;
   overflow: hidden;
 }
@@ -79,7 +79,7 @@
   letter-spacing: .27em;
 }
 
-.home-current .role-link {
+:is(.home-current, .agency-page) .role-link {
   margin-top: 2vw;
 }
 
@@ -89,43 +89,6 @@
 
 .home-current .client-grid .client:not(a):hover {
   opacity: 1;
-}
-
-.home-current .contact {
-  display: block;
-  margin: clamp(24px, 5vw, 96px) 10.7% clamp(28px, 4vw, 76px);
-}
-
-.home-current .contact-link {
-  display: list-item;
-  width: fit-content;
-  cursor: pointer;
-}
-
-.home-current .contact-details {
-  display: grid;
-  justify-items: start;
-  gap: .55em;
-  width: fit-content;
-  max-width: 100%;
-  padding: .8em 1em;
-  background: #f3f3f3;
-  font-size: clamp(16px, 1.25vw, 24px);
-  overflow-wrap: anywhere;
-}
-
-.home-current .contact-details a {
-  text-decoration: underline;
-  text-underline-offset: .15em;
-}
-
-.home-current .footer {
-  font-family: Jost, Arial, sans-serif;
-}
-
-.home-current .footer-nav,
-.home-current .legal button {
-  font-weight: 600;
 }
 
 @media (min-width: 601px) {
@@ -151,7 +114,7 @@
 
   .home-current .hero-copy p {
     max-width: 26ch;
-    font-size: 18px;
+    font-size: 15px;
     line-height: 1.2;
   }
 
@@ -159,15 +122,12 @@
     display: none;
   }
 
-  .home-current .role-link {
+  :is(.home-current, .agency-page) .role-link {
     margin-top: 16px;
   }
 
-  .home-current .role-copy {
+  :is(.home-current, .agency-page) .role-copy {
     padding-right: 0;
   }
 
-  .home-current .contact {
-    margin-inline: var(--gutter);
-  }
 }

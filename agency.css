@@ -151,26 +151,37 @@
   }
 }
 
-.agency-map-contact {
-  position: absolute;
-  top: clamp(10px, 1.8vw, 34px);
-  left: clamp(10px, 1.8vw, 34px);
-  z-index: 1;
-  max-width: calc(100% - 60px);
-  padding: clamp(10px, 1.4vw, 26px);
-  background: #fff;
-  box-shadow: 0 2px 12px #0002;
-  color: #080808;
-  font-size: clamp(13px, 1.1vw, 20px);
-  font-style: normal;
-  line-height: 1.35;
+.agency-map-frame {
+  background: #f1f1ef;
 }
 
-.agency-map-contact-links {
-  margin-top: .55em;
+.agency-map-choice {
+  display: grid;
+  min-height: clamp(230px, 32vw, 480px);
+  justify-items: center;
+  align-content: center;
+  padding: 28px 20px;
+  text-align: center;
 }
 
-.agency-map-contact a {
+.agency-map-choice p {
+  max-width: 55ch;
+  margin: 0 0 .8em;
+}
+
+.agency-map-toggle {
+  padding: .65em 1em;
+  background: #080808;
+  color: #fff;
+}
+
+.agency-map-dismiss {
+  padding: 10px 20px;
+  text-align: right;
+}
+
+.agency-map-choice a,
+.agency-map-dismiss a {
   text-decoration: underline;
   text-underline-offset: .15em;
 }

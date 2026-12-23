@@ -67,6 +67,7 @@
 }
 
 .bcorp-fixed.is-visible {
+  pointer-events: auto;
   visibility: visible;
   opacity: 1;
   transition-duration: .85s, 0s;

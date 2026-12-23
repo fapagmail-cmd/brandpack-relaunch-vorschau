@@ -73,19 +73,21 @@ document.querySelectorAll('.discipline').forEach(row => {
 document.documentElement.classList.add('enhanced');
 
 const dialog = document.querySelector('.preview-dialog');
-document.addEventListener('click', event => {
-  const trigger = event.target.closest('[data-preview]');
-  if (!trigger) return;
-  event.preventDefault();
-  dialog.querySelector('#dialog-title').textContent = trigger.dataset.preview;
-  dialog.showModal();
-});
-dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
-dialog.querySelector('.dialog-back').addEventListener('click', () => dialog.close());
-dialog.addEventListener('click', event => {
-  const rect = dialog.getBoundingClientRect();
-  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
-});
+if (dialog) {
+  document.addEventListener('click', event => {
+    const trigger = event.target.closest('[data-preview]');
+    if (!trigger) return;
+    event.preventDefault();
+    dialog.querySelector('#dialog-title').textContent = trigger.dataset.preview;
+    dialog.showModal();
+  });
+  dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+  dialog.querySelector('.dialog-back').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    const rect = dialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+  });
+}
 
 // Auf der Startseite folgt die aktive Markierung den vorhandenen Abschnittslinks.
 function updateSectionNavigation() {

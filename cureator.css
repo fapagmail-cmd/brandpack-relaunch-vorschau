@@ -16,8 +16,8 @@
   display: block;
   width: min(100%, 940px);
   height: auto;
-  margin: 0 auto clamp(35px, 5vw, 84px);
-  background: #fff;
+  margin: clamp(35px, 5vw, 84px) auto 0;
+  mix-blend-mode: multiply;
 }
 
 .cureator-text {
@@ -36,8 +36,10 @@
   line-height: 1.04;
 }
 
-.cureator-title {
-  margin-bottom: .65em;
+.cureator-content .cureator-title {
+  margin-bottom: 1.4em;
+  font-size: clamp(23px, 3.2vw, 56px);
+  font-weight: 600;
 }
 
 .cureator-step + .cureator-step {
@@ -63,15 +65,6 @@
   font-size: clamp(25px, 3.65vw, 68px);
   font-weight: 600;
   line-height: 1.04;
-}
-
-.cureator-contact {
-  margin-top: clamp(42px, 9vw, 180px);
-  text-align: right;
-}
-
-.cureator-contact .contact-link {
-  font-size: clamp(15px, 1.45vw, 28px);
 }
 
 @media (max-width: 640px) {
