@@ -112,3 +112,38 @@
     margin-inline: var(--gutter);
   }
 }
+
+.variant-three .role:has(.role-destination) {
+  position: relative;
+}
+
+.role-destination {
+  display: block;
+}
+
+.role-destination::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+}
+
+.role-destination:focus-visible::after {
+  outline: 2px solid currentColor;
+  outline-offset: -5px;
+}
+
+.role:has(.role-destination) :is(.more-link, .language-toggle) {
+  z-index: 1;
+}
+
+.role:has(.role-destination) .more-link {
+  position: relative;
+}
+
+.variant-three .clients-matched {
+  padding-top: clamp(24px, 4vw, 75px);
+}
+
+.variant-three .clients-matched .client:not(a):hover {
+  opacity: 1;
+}
